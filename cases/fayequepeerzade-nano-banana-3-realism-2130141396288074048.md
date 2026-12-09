@@ -11,12 +11,6 @@
 | Author | [@fayequepeerzade](https://x.com/fayequepeerzade) |
 | Original post | 14k views · 134 likes · 8 reposts · 14 bookmarks · 19 replies (as of 2026-12-09) |
 
-## Prompt
-
-```text
-Nano Banana 3: Realism Test
-```
-
 ## Output
 
 [![Nano Banana 3 realism test details](https://files.evalcases.com/cases/fayequepeerzade-nano-banana-3-realism-2130141396288074048/x-image-94549ae000c2.png)](https://www.evalcases.com/cases/fayequepeerzade-nano-banana-3-realism-2130141396288074048)

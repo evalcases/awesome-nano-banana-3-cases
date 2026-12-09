@@ -11,12 +11,6 @@
 | Author | [@TimJayas](https://x.com/TimJayas) |
 | Original post | 44k views · 299 likes · 10 reposts · 46 bookmarks · 45 replies (as of 2026-12-09) |
 
-## Prompt
-
-```text
-Nano Banana 3 (left) vs GPT Image 2.6 (right)
-```
-
 ## Side-by-side output
 
 [![Arena first output: Nano Banana 3 vs GPT Image 2.6](https://files.evalcases.com/cases/timjayas-nano-banana-3-vs-gpt-arena-2130201941829689541/x-image-13482ae08306.jpg)](https://www.evalcases.com/cases/timjayas-nano-banana-3-vs-gpt-arena-2130201941829689541)

@@ -11,12 +11,6 @@
 | Author | [@LuminaBench](https://x.com/LuminaBench) |
 | Original post | 17k views · 249 likes · 10 reposts · 27 bookmarks · 19 replies (as of 2026-12-09) |
 
-## Prompt
-
-```text
-Same prompt but they both chose different styles
-```
-
 ## Side-by-side output
 
 [![Nano Banana 3 vs GPT Image 2.6 same prompt](https://files.evalcases.com/cases/luminabench-nano-banana-3-vs-gpt-2130346171570814993/x-image-96eed6b0d7d8.jpg)](https://www.evalcases.com/cases/luminabench-nano-banana-3-vs-gpt-2130346171570814993)

@@ -11,12 +11,6 @@ Pankaj 放出两张早期 Nano Banana 3 输出样张征求意见。
 | Author | [@pankajkumar_dev](https://x.com/pankajkumar_dev) |
 | Original post | 15k views · 164 likes · 6 reposts · 28 bookmarks · 21 replies (as of 2026-12-09) |
 
-## Prompt
-
-```text
-Nano Banana 3 outputs
-```
-
 ## Output
 
 [![Early Nano Banana 3 output samples](https://files.evalcases.com/cases/pankajkumar-nano-banana-3-outputs-2130220589290029274/x-image-cf6380797702.jpg)](https://www.evalcases.com/cases/pankajkumar-nano-banana-3-outputs-2130220589290029274)

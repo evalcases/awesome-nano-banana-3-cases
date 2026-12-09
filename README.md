@@ -158,7 +158,7 @@ Standard-tier prices stored on the Nano Banana 3 model record:
 | 🗂️ Other on the model page | **7** |
 | 🖥️ Interfaces & web on the model page | **1** |
 | 🏙️ 3D worlds on the model page | **1** |
-| 🔄 Model page checked | **December 9, 2026** |
+| 🔄 Model page rechecked | **December 9, 2026** |
 
 </div>
 
@@ -168,265 +168,30 @@ The same model page showed 0 cases in Games, Animation & video, and Simulations 
 
 ## 🔥 Featured Cases
 
-> ⭐ The four highest-liked posts in this list, plus both Nano Banana 3 vs GPT Image 2.6 comparisons. Like counts are the snapshots in the case files.
-
-### No. 1: Nano Banana 3 launch: isolate, layers, transparent backgrounds
-
-![Category](https://img.shields.io/badge/Category-2D%20graphics-blue)
-![Video](https://img.shields.io/badge/%E2%96%B6-Video-red)
-
-#### 📖 Description
-
-Google DeepMind launches Nano Banana 3 with a demo of step-by-step object isolation, layer splits, and transparent backgrounds.
-
-#### 📝 Prompt
-
-The original post shares the output below. A separate reusable prompt was not part of that post.
-
-#### 🖼️ Generated Images
-
-##### Image 1
-
-<div align="center">
-<a href="https://www.evalcases.com/cases/googledeepmind-nano-banana-3-launch-2130347348953845824"><img src="https://files.evalcases.com/cases/googledeepmind-nano-banana-3-launch-2130347348953845824/x-image-1573b7654722.jpg" width="700" alt="Nano Banana 3 launch: isolate, layers, transparent backgrounds - Image 1"></a>
-</div>
-
-▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/googledeepmind-nano-banana-3-launch-2130347348953845824)
-
-#### 📌 Details
-
-- **Author:** [@GoogleDeepMind](https://x.com/GoogleDeepMind)
-- **Source:** [X post](https://x.com/GoogleDeepMind/status/2130347348953845824)
-- **Published:** December 8, 2026
-- **Added to VibeBench:** 2026-12-08
-- **Original post:** 305k views · 7.6k likes · 590 reposts · 1.5k bookmarks · 248 replies (as of 2026-12-08)
-- **Category:** [2D graphics](https://www.evalcases.com/categories/graphics-2d)
-- **Case file:** [cases/googledeepmind-nano-banana-3-launch-2130347348953845824.md](cases/googledeepmind-nano-banana-3-launch-2130347348953845824.md)
-
-**[👉 Watch or run on VibeBench →](https://www.evalcases.com/cases/googledeepmind-nano-banana-3-launch-2130347348953845824)**
-
----
-
-### No. 2: Official Nano Banana 3 intro reel
-
-![Category](https://img.shields.io/badge/Category-2D%20graphics-blue)
-![Video](https://img.shields.io/badge/%E2%96%B6-Video-red)
-
-#### 📖 Description
-
-@NanoBanana introduces Nano Banana 3 with transparent backgrounds, layer decomposition, hex/font control, 8K upscaling, and multi-turn consistency.
-
-#### 📝 Prompt
-
-The original post shares the output below. A separate reusable prompt was not part of that post.
-
-#### 🖼️ Generated Images
-
-##### Image 1
-
-<div align="center">
-<a href="https://www.evalcases.com/cases/nanobanana-nano-banana-3-intro-2130347878157889653"><img src="https://files.evalcases.com/cases/nanobanana-nano-banana-3-intro-2130347878157889653/x-image-02f68e1c9d68.jpg" width="700" alt="Official Nano Banana 3 intro reel - Image 1"></a>
-</div>
-
-▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/nanobanana-nano-banana-3-intro-2130347878157889653)
-
-#### 📌 Details
-
-- **Author:** [@NanoBanana](https://x.com/NanoBanana)
-- **Source:** [X post](https://x.com/NanoBanana/status/2130347878157889653)
-- **Published:** December 8, 2026
-- **Added to VibeBench:** 2026-12-08
-- **Original post:** 109k views · 2.8k likes · 221 reposts · 646 bookmarks · 104 replies (as of 2026-12-08)
-- **Category:** [2D graphics](https://www.evalcases.com/categories/graphics-2d)
-- **Case file:** [cases/nanobanana-nano-banana-3-intro-2130347878157889653.md](cases/nanobanana-nano-banana-3-intro-2130347878157889653.md)
-
-**[👉 Watch or run on VibeBench →](https://www.evalcases.com/cases/nanobanana-nano-banana-3-intro-2130347878157889653)**
-
----
-
-### No. 3: Google: Nano Banana 3 is here with layer and brand controls
-
-![Category](https://img.shields.io/badge/Category-2D%20graphics-blue)
-![Video](https://img.shields.io/badge/%E2%96%B6-Video-red)
-
-#### 📖 Description
-
-Google announces Nano Banana 3 with controls for layers, objects, hex colors, fonts, and steadier multi-turn edits, plus a feature reel.
-
-#### 📝 Prompt
-
-The original post shares the output below. A separate reusable prompt was not part of that post.
-
-#### 🖼️ Generated Images
-
-##### Image 1
-
-<div align="center">
-<a href="https://www.evalcases.com/cases/google-nano-banana-3-here-2130348006130020494"><img src="https://files.evalcases.com/cases/google-nano-banana-3-here-2130348006130020494/x-image-b6abe7c1f0a7.jpg" width="700" alt="Google: Nano Banana 3 is here with layer and brand controls - Image 1"></a>
-</div>
-
-▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/google-nano-banana-3-here-2130348006130020494)
-
-#### 📌 Details
-
-- **Author:** [@Google](https://x.com/Google)
-- **Source:** [X post](https://x.com/Google/status/2130348006130020494)
-- **Published:** December 8, 2026
-- **Added to VibeBench:** 2026-12-08
-- **Original post:** 136k views · 2.3k likes · 179 reposts · 383 bookmarks · 112 replies (as of 2026-12-08)
-- **Category:** [2D graphics](https://www.evalcases.com/categories/graphics-2d)
-- **Case file:** [cases/google-nano-banana-3-here-2130348006130020494.md](cases/google-nano-banana-3-here-2130348006130020494.md)
-
-**[👉 Watch or run on VibeBench →](https://www.evalcases.com/cases/google-nano-banana-3-here-2130348006130020494)**
-
----
-
-### No. 4: Google AI: Nano Banana 3 as a precision editing workflow
-
-![Category](https://img.shields.io/badge/Category-2D%20graphics-blue)
-![Video](https://img.shields.io/badge/%E2%96%B6-Video-red)
-
-#### 📖 Description
-
-Google AI introduces Nano Banana 3 for isolating objects, splitting layers, hex/font control, transparent backgrounds, and SVG outputs.
-
-#### 📝 Prompt
-
-The original post shares the output below. A separate reusable prompt was not part of that post.
-
-#### 🖼️ Generated Images
-
-##### Image 1
-
-<div align="center">
-<a href="https://www.evalcases.com/cases/googleai-nano-banana-3-workflow-2130347339936088108"><img src="https://files.evalcases.com/cases/googleai-nano-banana-3-workflow-2130347339936088108/x-image-942e0dbaa75e.jpg" width="700" alt="Google AI: Nano Banana 3 as a precision editing workflow - Image 1"></a>
-</div>
-
-▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/googleai-nano-banana-3-workflow-2130347339936088108)
-
-#### 📌 Details
-
-- **Author:** [@GoogleAI](https://x.com/GoogleAI)
-- **Source:** [X post](https://x.com/GoogleAI/status/2130347339936088108)
-- **Published:** December 8, 2026
-- **Added to VibeBench:** 2026-12-08
-- **Original post:** 31k views · 730 likes · 56 reposts · 147 bookmarks · 38 replies (as of 2026-12-08)
-- **Category:** [2D graphics](https://www.evalcases.com/categories/graphics-2d)
-- **Case file:** [cases/googleai-nano-banana-3-workflow-2130347339936088108.md](cases/googleai-nano-banana-3-workflow-2130347339936088108.md)
-
-**[👉 Watch or run on VibeBench →](https://www.evalcases.com/cases/googleai-nano-banana-3-workflow-2130347339936088108)**
-
----
-
-### No. 5: Arena first output: Nano Banana 3 vs GPT Image 2.6
-
-![Language-EN](https://img.shields.io/badge/Language-EN-blue)
-![Comparison](https://img.shields.io/badge/Comparison-vs%20GPT%20Image%202.6-orange)
-
-#### 📖 Description
-
-竞技场首出图对比，作者觉得 NB3 更 juicy，GPT 仍有噪点。
-
-#### 💬 What the author said
-
-> Nano Banana 3 (left) vs GPT Image 2.6 (right)
->
-> i got my first nano banana 3 output which is being testing inside Arena under name gemini-nano-banana-2.1
->
-> nano banana looks so much juicier and tastier while gpt still struggles with noise
-
-#### 📝 Prompt
-
-```
-Nano Banana 3 (left) vs GPT Image 2.6 (right)
-```
-
-#### 🖼️ Generated Images
-
-##### Image 1
-
-<div align="center">
-<a href="https://www.evalcases.com/cases/timjayas-nano-banana-3-vs-gpt-arena-2130201941829689541"><img src="https://files.evalcases.com/cases/timjayas-nano-banana-3-vs-gpt-arena-2130201941829689541/x-image-13482ae08306.jpg" width="700" alt="Arena first output: Nano Banana 3 vs GPT Image 2.6 - Image 1"></a>
-</div>
-
-##### Image 2
-
-<div align="center">
-<a href="https://www.evalcases.com/cases/timjayas-nano-banana-3-vs-gpt-arena-2130201941829689541"><img src="https://files.evalcases.com/cases/timjayas-nano-banana-3-vs-gpt-arena-2130201941829689541/x-image-b7d34ea06b95.jpg" width="700" alt="Arena first output: Nano Banana 3 vs GPT Image 2.6 - Image 2"></a>
-</div>
-
-#### 📌 Details
-
-- **Author:** [@TimJayas](https://x.com/TimJayas)
-- **Source:** [X post](https://x.com/TimJayas/status/2130201941829689541)
-- **Published:** December 8, 2026
-- **Added to VibeBench:** 2026-12-09
-- **Original post:** 44k views · 299 likes · 10 reposts · 46 bookmarks · 45 replies (as of 2026-12-09)
-- **Category:** [Comparisons](https://www.evalcases.com/categories/comparison)
-- **Models:** [Nano Banana 3](https://www.evalcases.com/models/nano-banana-3) vs [GPT Image 2.6](https://www.evalcases.com/models/gpt-image-2-6)
-- **Case file:** [comparisons/timjayas-nano-banana-3-vs-gpt-arena-2130201941829689541.md](comparisons/timjayas-nano-banana-3-vs-gpt-arena-2130201941829689541.md)
-
-**[👉 Watch or run on VibeBench →](https://www.evalcases.com/cases/timjayas-nano-banana-3-vs-gpt-arena-2130201941829689541)**
-
----
-
-### No. 6: Nano Banana 3 vs GPT Image 2.6 same prompt
-
-![Language-EN](https://img.shields.io/badge/Language-EN-blue)
-![Comparison](https://img.shields.io/badge/Comparison-vs%20GPT%20Image%202.6-orange)
-
-#### 📖 Description
-
-同提示词左右对比，作者更偏好 Nano Banana 3 的风格。
-
-#### 💬 What the author said
-
-> Nano Banana 3 (left) vs GPT Image 2.6 (right)
->
-> Same prompt but they both chose different styles 😂
->
-> I prefer Nano Banana 3
-
-#### 📝 Prompt
-
-```
-Same prompt but they both chose different styles
-```
-
-#### 🖼️ Generated Images
-
-##### Image 1
-
-<div align="center">
-<a href="https://www.evalcases.com/cases/luminabench-nano-banana-3-vs-gpt-2130346171570814993"><img src="https://files.evalcases.com/cases/luminabench-nano-banana-3-vs-gpt-2130346171570814993/x-image-96eed6b0d7d8.jpg" width="700" alt="Nano Banana 3 vs GPT Image 2.6 same prompt - Image 1"></a>
-</div>
-
-##### Image 2
-
-<div align="center">
-<a href="https://www.evalcases.com/cases/luminabench-nano-banana-3-vs-gpt-2130346171570814993"><img src="https://files.evalcases.com/cases/luminabench-nano-banana-3-vs-gpt-2130346171570814993/x-image-b2184875cdbe.jpg" width="700" alt="Nano Banana 3 vs GPT Image 2.6 same prompt - Image 2"></a>
-</div>
-
-#### 📌 Details
-
-- **Author:** [@LuminaBench](https://x.com/LuminaBench)
-- **Source:** [X post](https://x.com/LuminaBench/status/2130346171570814993)
-- **Published:** December 8, 2026
-- **Added to VibeBench:** 2026-12-09
-- **Original post:** 17k views · 249 likes · 10 reposts · 27 bookmarks · 19 replies (as of 2026-12-09)
-- **Category:** [Comparisons](https://www.evalcases.com/categories/comparison)
-- **Models:** [Nano Banana 3](https://www.evalcases.com/models/nano-banana-3) vs [GPT Image 2.6](https://www.evalcases.com/models/gpt-image-2-6)
-- **Case file:** [comparisons/luminabench-nano-banana-3-vs-gpt-2130346171570814993.md](comparisons/luminabench-nano-banana-3-vs-gpt-2130346171570814993.md)
-
-**[👉 Watch or run on VibeBench →](https://www.evalcases.com/cases/luminabench-nano-banana-3-vs-gpt-2130346171570814993)**
+> ⭐ The four highest-liked posts in this list, plus both Nano Banana 3 vs GPT Image 2.6 comparisons. Like counts are the snapshots in the case files. Each preview jumps to that case's full card.
+
+<table>
+<tr>
+<td align="center" valign="top" width="25%"><a href="#googledeepmind-nano-banana-3-launch-2130347348953845824"><img src="assets/thumbs/googledeepmind-nano-banana-3-launch-2130347348953845824.jpg" width="200" alt="Nano Banana 3 launch: isolate, layers, transparent backgrounds"></a><br><a href="#googledeepmind-nano-banana-3-launch-2130347348953845824">Nano Banana 3 launch: isolate, layers, transparent backgrounds</a> · 👍 7.6k</td>
+<td align="center" valign="top" width="25%"><a href="#nanobanana-nano-banana-3-intro-2130347878157889653"><img src="assets/thumbs/nanobanana-nano-banana-3-intro-2130347878157889653.jpg" width="200" alt="Official Nano Banana 3 intro reel"></a><br><a href="#nanobanana-nano-banana-3-intro-2130347878157889653">Official Nano Banana 3 intro reel</a> · 👍 2.8k</td>
+<td align="center" valign="top" width="25%"><a href="#google-nano-banana-3-here-2130348006130020494"><img src="assets/thumbs/google-nano-banana-3-here-2130348006130020494.jpg" width="200" alt="Google: Nano Banana 3 is here with layer and brand controls"></a><br><a href="#google-nano-banana-3-here-2130348006130020494">Google: Nano Banana 3 is here with layer and brand controls</a> · 👍 2.3k</td>
+<td align="center" valign="top" width="25%"><a href="#googleai-nano-banana-3-workflow-2130347339936088108"><img src="assets/thumbs/googleai-nano-banana-3-workflow-2130347339936088108.jpg" width="200" alt="Google AI: Nano Banana 3 as a precision editing workflow"></a><br><a href="#googleai-nano-banana-3-workflow-2130347339936088108">Google AI: Nano Banana 3 as a precision editing workflow</a> · 👍 730</td>
+</tr>
+<tr>
+<td align="center" valign="top" width="25%"><a href="#timjayas-nano-banana-3-vs-gpt-arena-2130201941829689541"><img src="assets/thumbs/timjayas-nano-banana-3-vs-gpt-arena-2130201941829689541.jpg" width="200" alt="Arena first output: Nano Banana 3 vs GPT Image 2.6"></a><br><a href="#timjayas-nano-banana-3-vs-gpt-arena-2130201941829689541">Arena first output: Nano Banana 3 vs GPT Image 2.6</a> · 👍 299</td>
+<td align="center" valign="top" width="25%"><a href="#luminabench-nano-banana-3-vs-gpt-2130346171570814993"><img src="assets/thumbs/luminabench-nano-banana-3-vs-gpt-2130346171570814993.jpg" width="200" alt="Nano Banana 3 vs GPT Image 2.6 same prompt"></a><br><a href="#luminabench-nano-banana-3-vs-gpt-2130346171570814993">Nano Banana 3 vs GPT Image 2.6 same prompt</a> · 👍 249</td>
+</tr>
+</table>
 
 ---
 
 ## 📋 All Cases
 
-Every curated case, grouped the way VibeBench categorizes it. Featured cases are repeated here so each category is complete.
+Every curated case, grouped the way VibeBench categorizes it. Each card appears once. The featured previews above link here.
 
 <a id="graphics-2d"></a>
+
+<a id="googledeepmind-nano-banana-3-launch-2130347348953845824"></a>
 
 ### No. 1: 2D graphics - Nano Banana 3 launch: isolate, layers, transparent backgrounds
 
@@ -465,6 +230,8 @@ The original post shares the output below. A separate reusable prompt was not pa
 
 ---
 
+<a id="nanobanana-nano-banana-3-intro-2130347878157889653"></a>
+
 ### No. 2: 2D graphics - Official Nano Banana 3 intro reel
 
 ![Category](https://img.shields.io/badge/Category-2D%20graphics-blue)
@@ -501,6 +268,8 @@ The original post shares the output below. A separate reusable prompt was not pa
 **[👉 Watch or run on VibeBench →](https://www.evalcases.com/cases/nanobanana-nano-banana-3-intro-2130347878157889653)**
 
 ---
+
+<a id="google-nano-banana-3-here-2130348006130020494"></a>
 
 ### No. 3: 2D graphics - Google: Nano Banana 3 is here with layer and brand controls
 
@@ -539,6 +308,8 @@ The original post shares the output below. A separate reusable prompt was not pa
 
 ---
 
+<a id="googleai-nano-banana-3-workflow-2130347339936088108"></a>
+
 ### No. 4: 2D graphics - Google AI: Nano Banana 3 as a precision editing workflow
 
 ![Category](https://img.shields.io/badge/Category-2D%20graphics-blue)
@@ -575,6 +346,8 @@ The original post shares the output below. A separate reusable prompt was not pa
 **[👉 Watch or run on VibeBench →](https://www.evalcases.com/cases/googleai-nano-banana-3-workflow-2130347339936088108)**
 
 ---
+
+<a id="googledevs-nano-banana-3-lamp-2130347734054170655"></a>
 
 ### No. 5: 2D graphics - Nano Banana 3: sketch to 3D-printed lamp via multi-turn edits
 
@@ -613,6 +386,8 @@ The original post shares the output below. A separate reusable prompt was not pa
 
 ---
 
+<a id="fofr-nano-banana-3-blog-summary-2130348639533092909"></a>
+
 ### No. 6: 2D graphics - Nano Banana 3 summarizes its own launch blog as a feature map
 
 ![Language-EN](https://img.shields.io/badge/Language-EN-blue)
@@ -649,6 +424,8 @@ I gave Nano Banana 3 the blog post and asked for a summary of the content
 **[👉 Watch or run on VibeBench →](https://www.evalcases.com/cases/fofr-nano-banana-3-blog-summary-2130348639533092909)**
 
 ---
+
+<a id="dynamicwebpaige-nano-banana-3-studio-2130348573632147775"></a>
 
 ### No. 7: 2D graphics - NanoBanana 3 Studio: native transparent PNG + layered SVG
 
@@ -687,6 +464,8 @@ The original post shares the output below. A separate reusable prompt was not pa
 
 ---
 
+<a id="runwayml-nano-banana-3-2130350896899035367"></a>
+
 ### No. 8: 2D graphics - Runway ships Nano Banana 3 with 8K, layers, and SVG
 
 ![Category](https://img.shields.io/badge/Category-2D%20graphics-blue)
@@ -723,6 +502,8 @@ The original post shares the output below. A separate reusable prompt was not pa
 **[👉 Watch or run on VibeBench →](https://www.evalcases.com/cases/runwayml-nano-banana-3-2130350896899035367)**
 
 ---
+
+<a id="google-nano-banana-3-layers-2130348008009089133"></a>
 
 ### No. 9: 2D graphics - Nano Banana 3 splits flat images into editable layers
 
@@ -771,9 +552,10 @@ The original post shares the output below. A separate reusable prompt was not pa
 
 <a id="object-3d"></a>
 
+<a id="fayequepeerzade-nano-banana-3-realism-2130141396288074048"></a>
+
 ### No. 10: 3D objects - Nano Banana 3 realism test details
 
-![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 ![Category](https://img.shields.io/badge/Category-3D%20objects-blue)
 
 #### 📖 Description
@@ -782,9 +564,7 @@ The original post shares the output below. A separate reusable prompt was not pa
 
 #### 📝 Prompt
 
-```
-Nano Banana 3: Realism Test
-```
+The original post shares the output below. A separate reusable prompt was not part of that post.
 
 #### 🖼️ Generated Images
 
@@ -816,9 +596,10 @@ Nano Banana 3: Realism Test
 
 <a id="other"></a>
 
+<a id="pankajkumar-nano-banana-3-outputs-2130220589290029274"></a>
+
 ### No. 11: Other - Early Nano Banana 3 output samples
 
-![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 ![Category](https://img.shields.io/badge/Category-Other-lightgrey)
 
 #### 📖 Description
@@ -827,9 +608,7 @@ Pankaj 放出两张早期 Nano Banana 3 输出样张征求意见。
 
 #### 📝 Prompt
 
-```
-Nano Banana 3 outputs
-```
+The original post shares the output below. A separate reusable prompt was not part of that post.
 
 #### 🖼️ Generated Images
 
@@ -859,9 +638,10 @@ Nano Banana 3 outputs
 
 ---
 
+<a id="fayequepeerzade-nano-banana-3-first-2130139435329331537"></a>
+
 ### No. 12: Other - First Arena-routed Nano Banana 3 output
 
-![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 ![Category](https://img.shields.io/badge/Category-Other-lightgrey)
 
 #### 📖 Description
@@ -870,9 +650,7 @@ Nano Banana 3 outputs
 
 #### 📝 Prompt
 
-```
-First output of Nano Banana 3
-```
+The original post shares the output below. A separate reusable prompt was not part of that post.
 
 #### 🖼️ Generated Images
 
@@ -904,9 +682,10 @@ First output of Nano Banana 3
 
 <a id="comparison"></a>
 
+<a id="timjayas-nano-banana-3-vs-gpt-arena-2130201941829689541"></a>
+
 ### No. 13: Comparisons - Arena first output: Nano Banana 3 vs GPT Image 2.6
 
-![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 ![Comparison](https://img.shields.io/badge/Comparison-vs%20GPT%20Image%202.6-orange)
 
 #### 📖 Description
@@ -923,9 +702,7 @@ First output of Nano Banana 3
 
 #### 📝 Prompt
 
-```
-Nano Banana 3 (left) vs GPT Image 2.6 (right)
-```
+The original post shares the output below. A separate reusable prompt was not part of that post.
 
 #### 🖼️ Generated Images
 
@@ -956,9 +733,10 @@ Nano Banana 3 (left) vs GPT Image 2.6 (right)
 
 ---
 
+<a id="luminabench-nano-banana-3-vs-gpt-2130346171570814993"></a>
+
 ### No. 14: Comparisons - Nano Banana 3 vs GPT Image 2.6 same prompt
 
-![Language-EN](https://img.shields.io/badge/Language-EN-blue)
 ![Comparison](https://img.shields.io/badge/Comparison-vs%20GPT%20Image%202.6-orange)
 
 #### 📖 Description
@@ -975,9 +753,7 @@ Nano Banana 3 (left) vs GPT Image 2.6 (right)
 
 #### 📝 Prompt
 
-```
-Same prompt but they both chose different styles
-```
+The original post shares the output below. A separate reusable prompt was not part of that post.
 
 #### 🖼️ Generated Images
 
@@ -1014,7 +790,7 @@ Same prompt but they both chose different styles
 
 ### 🎯 The model page has the wider set
 
-This README documents **14** cases that clear the bar below. On December 9, 2026 the Nano Banana 3 model page listed **95** cases.
+This README documents **14** cases that clear the bar below. Rechecked December 9, 2026: the Nano Banana 3 model page still lists **95** cases.
 
 **[👉 View all Nano Banana 3 cases on VibeBench](https://www.evalcases.com/models/nano-banana-3)**
 

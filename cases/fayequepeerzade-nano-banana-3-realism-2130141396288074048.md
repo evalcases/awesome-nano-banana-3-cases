@@ -2,7 +2,7 @@
 
 > ▶ **See it on VibeBench:** https://www.evalcases.com/cases/fayequepeerzade-nano-banana-3-realism-2130141396288074048
 
-早期 Realism Test，作者强调微小细节表现。
+An early realism test. The author stresses how small details come through.
 
 | | |
 |---|---|

@@ -2,7 +2,7 @@
 
 > ▶ **See it on VibeBench:** https://www.evalcases.com/cases/pankajkumar-nano-banana-3-crazy-gens-2130353393621487638
 
-Pankaj 一口气贴出 11 张 Nano Banana 3 生成图，覆盖多种题材。
+Pankaj posted 11 Nano Banana 3 images at once, covering several subjects.
 
 | | |
 |---|---|

@@ -403,7 +403,7 @@ The original post shares the output below. A separate reusable prompt was not pa
 
 #### 📖 Description
 
-fofr 把官方博客喂给 Nano Banana 3，让它生成一张功能总结信息图。
+fofr fed the official blog post to Nano Banana 3 and had it generate an infographic summarizing the features.
 
 #### 📝 Prompt
 
@@ -607,7 +607,7 @@ The original post shares the output below. A separate reusable prompt was not pa
 
 #### 📖 Description
 
-早期 Realism Test，作者强调微小细节表现。
+An early realism test. The author stresses how small details come through.
 
 #### 📝 Prompt
 
@@ -651,7 +651,7 @@ The original post shares the output below. A separate reusable prompt was not pa
 
 #### 📖 Description
 
-Nandkishor 用 Nano Banana 3 生成一张高逼真人群场景图。
+Nandkishor used Nano Banana 3 to generate a highly photorealistic crowd scene.
 
 #### 📝 Prompt
 
@@ -689,7 +689,7 @@ The original post shares the output below. A separate reusable prompt was not pa
 
 #### 📖 Description
 
-Pankaj 放出两张早期 Nano Banana 3 输出样张征求意见。
+Pankaj posted two early Nano Banana 3 samples and asked for opinions.
 
 #### 📝 Prompt
 
@@ -731,7 +731,7 @@ The original post shares the output below. A separate reusable prompt was not pa
 
 #### 📖 Description
 
-竞技场以 gemini-nano-banana-2.1 名义路由的首张 Nano Banana 3 输出。
+The first Nano Banana 3 output routed through the arena under the name gemini-nano-banana-2.1.
 
 #### 📝 Prompt
 
@@ -773,7 +773,7 @@ The original post shares the output below. A separate reusable prompt was not pa
 
 #### 📖 Description
 
-Pankaj 一口气贴出 11 张 Nano Banana 3 生成图，覆盖多种题材。
+Pankaj posted 11 Nano Banana 3 images at once, covering several subjects.
 
 #### 📝 Prompt
 
@@ -871,7 +871,7 @@ The original post shares the output below. A separate reusable prompt was not pa
 
 #### 📖 Description
 
-竞技场首出图对比，作者觉得 NB3 更 juicy，GPT 仍有噪点。
+A first-output comparison from the arena. The author finds NB3 juicier, while GPT still has noise.
 
 #### 💬 What the author said
 
@@ -922,7 +922,7 @@ The original post shares the output below. A separate reusable prompt was not pa
 
 #### 📖 Description
 
-同提示词左右对比，作者更偏好 Nano Banana 3 的风格。
+A same-prompt side-by-side comparison. The author prefers Nano Banana 3's style.
 
 #### 💬 What the author said
 
@@ -974,7 +974,7 @@ The original post shares the output below. A separate reusable prompt was not pa
 
 #### 📖 Description
 
-同提示词喫茶店快照左右对比，左 NB3、右 ChatGPT Images 2.6。
+A same-prompt side-by-side cafe snap, with NB3 on the left and ChatGPT Images 2.6 on the right.
 
 #### 📝 Prompt
 

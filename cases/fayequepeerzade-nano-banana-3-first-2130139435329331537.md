@@ -2,7 +2,7 @@
 
 > ▶ **See it on VibeBench:** https://www.evalcases.com/cases/fayequepeerzade-nano-banana-3-first-2130139435329331537
 
-竞技场以 gemini-nano-banana-2.1 名义路由的首张 Nano Banana 3 输出。
+The first Nano Banana 3 output routed through the arena under the name gemini-nano-banana-2.1.
 
 | | |
 |---|---|

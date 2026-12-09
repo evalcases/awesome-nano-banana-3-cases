@@ -2,7 +2,7 @@
 
 > ▶ **See it on VibeBench:** https://www.evalcases.com/cases/luminabench-nano-banana-3-vs-gpt-2130346171570814993
 
-同提示词左右对比，作者更偏好 Nano Banana 3 的风格。
+A same-prompt side-by-side comparison. The author prefers Nano Banana 3's style.
 
 | | |
 |---|---|

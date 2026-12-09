@@ -2,7 +2,7 @@
 
 > ▶ **See it on VibeBench:** https://www.evalcases.com/cases/halukik-nano-banana-3-vs-gpt-cafe-snap-2130448042172289220
 
-同提示词喫茶店快照左右对比，左 NB3、右 ChatGPT Images 2.6。
+A same-prompt side-by-side cafe snap, with NB3 on the left and ChatGPT Images 2.6 on the right.
 
 | | |
 |---|---|

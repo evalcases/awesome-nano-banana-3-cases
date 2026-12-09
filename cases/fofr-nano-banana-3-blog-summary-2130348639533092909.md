@@ -2,7 +2,7 @@
 
 > ▶ **See it on VibeBench:** https://www.evalcases.com/cases/fofr-nano-banana-3-blog-summary-2130348639533092909
 
-fofr 把官方博客喂给 Nano Banana 3，让它生成一张功能总结信息图。
+fofr fed the official blog post to Nano Banana 3 and had it generate an infographic summarizing the features.
 
 | | |
 |---|---|

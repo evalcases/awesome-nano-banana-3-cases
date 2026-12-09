@@ -2,7 +2,7 @@
 
 > ▶ **See it on VibeBench:** https://www.evalcases.com/cases/pankajkumar-nano-banana-3-outputs-2130220589290029274
 
-Pankaj 放出两张早期 Nano Banana 3 输出样张征求意见。
+Pankaj posted two early Nano Banana 3 samples and asked for opinions.
 
 | | |
 |---|---|

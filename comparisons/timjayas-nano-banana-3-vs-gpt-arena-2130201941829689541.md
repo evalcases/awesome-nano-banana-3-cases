@@ -2,7 +2,7 @@
 
 > ▶ **See it on VibeBench:** https://www.evalcases.com/cases/timjayas-nano-banana-3-vs-gpt-arena-2130201941829689541
 
-竞技场首出图对比，作者觉得 NB3 更 juicy，GPT 仍有噪点。
+A first-output comparison from the arena. The author finds NB3 juicier, while GPT still has noise.
 
 | | |
 |---|---|

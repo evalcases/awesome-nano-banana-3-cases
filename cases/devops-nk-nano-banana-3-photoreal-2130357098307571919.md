@@ -2,7 +2,7 @@
 
 > ▶ **See it on VibeBench:** https://www.evalcases.com/cases/devops-nk-nano-banana-3-photoreal-2130357098307571919
 
-Nandkishor 用 Nano Banana 3 生成一张高逼真人群场景图。
+Nandkishor used Nano Banana 3 to generate a highly photorealistic crowd scene.
 
 | | |
 |---|---|

@@ -1,6 +1,6 @@
 # Arena first output: Nano Banana 3 vs GPT Image 2.6
 
-> ▶ **See it on VibeBench:** https://www.evalcases.com/cases/timjayas-nano-banana-3-vs-gpt-arena-2130201941829689541
+> ▶ **See it on EvalCases:** https://www.evalcases.com/cases/timjayas-nano-banana-3-vs-gpt-arena-2130201941829689541
 
 竞技场首出图对比，作者觉得 NB3 更 juicy，GPT 仍有噪点。
 
@@ -32,6 +32,6 @@ Nano Banana 3 (left) vs GPT Image 2.6 (right)
 > nano banana looks so much juicier and tastier while gpt still struggles with noise
 
 ---
-[Original post](https://x.com/TimJayas/status/2130201941829689541) by @TimJayas · added to VibeBench on 2026-12-09 · [View on evalcases.com](https://www.evalcases.com/cases/timjayas-nano-banana-3-vs-gpt-arena-2130201941829689541)
+[Original post](https://x.com/TimJayas/status/2130201941829689541) by @TimJayas · added to EvalCases on 2026-12-09 · [View on evalcases.com](https://www.evalcases.com/cases/timjayas-nano-banana-3-vs-gpt-arena-2130201941829689541)
 
 _The prompt and output belong to the original author. Want it removed? [Open an issue](https://github.com/evalcases/awesome-nano-banana-3-cases/issues/new)._

@@ -1,6 +1,6 @@
 # First Arena-routed Nano Banana 3 output
 
-> ▶ **See it on VibeBench:** https://www.evalcases.com/cases/fayequepeerzade-nano-banana-3-first-2130139435329331537
+> ▶ **See it on EvalCases:** https://www.evalcases.com/cases/fayequepeerzade-nano-banana-3-first-2130139435329331537
 
 竞技场以 gemini-nano-banana-2.1 名义路由的首张 Nano Banana 3 输出。
 
@@ -24,6 +24,6 @@ First output of Nano Banana 3
 [![First Arena-routed Nano Banana 3 output](https://files.evalcases.com/cases/fayequepeerzade-nano-banana-3-first-2130139435329331537/x-image-3b9b44bd6085.png)](https://www.evalcases.com/cases/fayequepeerzade-nano-banana-3-first-2130139435329331537)
 
 ---
-[Original post](https://x.com/fayequepeerzade/status/2130139435329331537) by @fayequepeerzade · added to VibeBench on 2026-12-09 · [View on evalcases.com](https://www.evalcases.com/cases/fayequepeerzade-nano-banana-3-first-2130139435329331537)
+[Original post](https://x.com/fayequepeerzade/status/2130139435329331537) by @fayequepeerzade · added to EvalCases on 2026-12-09 · [View on evalcases.com](https://www.evalcases.com/cases/fayequepeerzade-nano-banana-3-first-2130139435329331537)
 
 _The prompt and output belong to the original author. Want it removed? [Open an issue](https://github.com/evalcases/awesome-nano-banana-3-cases/issues/new)._

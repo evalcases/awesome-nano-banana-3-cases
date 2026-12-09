@@ -1,0 +1,21 @@
+# Photoreal crowd scene that made the poster say we're cooked
+
+> ▶ **See it on VibeBench:** https://www.evalcases.com/cases/devops-nk-nano-banana-3-photoreal-2130357098307571919
+
+Nandkishor used Nano Banana 3 to generate a highly photorealistic crowd scene.
+
+| | |
+|---|---|
+| Model | [Nano Banana 3](../README.md) |
+| Category | [3D worlds](https://www.evalcases.com/categories/world-3d) |
+| Author | [@devops_nk](https://x.com/devops_nk) |
+| Original post | 5.1k views · 54 likes · 4 reposts · 15 bookmarks · 8 replies (as of 2026-12-09) |
+
+## Output
+
+[![Photoreal crowd scene that made the poster say we're cooked](https://files.evalcases.com/cases/devops-nk-nano-banana-3-photoreal-2130357098307571919/x-image-fa2e65d2a64a.jpg)](https://www.evalcases.com/cases/devops-nk-nano-banana-3-photoreal-2130357098307571919)
+
+---
+[Original post](https://x.com/devops_nk/status/2130357098307571919) by @devops_nk · added to VibeBench on 2026-12-09 · [View on evalcases.com](https://www.evalcases.com/cases/devops-nk-nano-banana-3-photoreal-2130357098307571919)
+
+_The prompt and output belong to the original author. Want it removed? [Open an issue](https://github.com/evalcases/awesome-nano-banana-3-cases/issues/new)._

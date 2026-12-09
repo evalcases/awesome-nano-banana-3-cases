@@ -790,7 +790,7 @@ The original post shares the output below. A separate reusable prompt was not pa
 
 ### 🎯 The model page has the wider set
 
-This README documents **14** cases that clear the bar below. Rechecked December 9, 2026: the Nano Banana 3 model page still lists **95** cases.
+This README currently documents **14** cases. Rechecked December 9, 2026: the Nano Banana 3 model page still lists **95** cases. The bar for what gets in is below.
 
 **[👉 View all Nano Banana 3 cases on VibeBench](https://www.evalcases.com/models/nano-banana-3)**
 
@@ -802,7 +802,7 @@ The model page is where a case can be watched or run, and where the same prompt 
 
 ## ✅ What gets in
 
-Only good cases: ones VibeBench marked amazing or featured, or whose original post earned at least 100 points (likes + 2 × bookmarks).
+Only good cases: ones VibeBench marked amazing or featured, or whose original post earned at least 50 points (likes + 2 × bookmarks).
 
 Each post in this list also has its own file under [`cases/`](cases) or [`comparisons/`](comparisons), with the same source link and output.
 

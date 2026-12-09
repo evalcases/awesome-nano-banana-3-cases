@@ -2,7 +2,7 @@
 
 > ▶ **See it on VibeBench:** https://www.evalcases.com/cases/luminabench-nano-banana-3-vs-gpt-2130346171570814993
 
-A same-prompt side-by-side comparison. The author prefers Nano Banana 3's style.
+同提示词左右对比，作者更偏好 Nano Banana 3 的风格。
 
 | | |
 |---|---|
@@ -10,6 +10,12 @@ A same-prompt side-by-side comparison. The author prefers Nano Banana 3's style.
 | Category | [Comparisons](https://www.evalcases.com/categories/comparison), [Other](https://www.evalcases.com/categories/other) |
 | Author | [@LuminaBench](https://x.com/LuminaBench) |
 | Original post | 17k views · 249 likes · 10 reposts · 27 bookmarks · 19 replies (as of 2026-12-09) |
+
+## Prompt
+
+```text
+Same prompt but they both chose different styles
+```
 
 ## Side-by-side output
 

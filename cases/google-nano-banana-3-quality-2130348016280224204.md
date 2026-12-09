@@ -9,7 +9,7 @@ Google demo of Nano Banana 3 richer lighting, finer textures, recognizable chara
 | Model | [Nano Banana 3](../README.md) |
 | Category | [2D graphics](https://www.evalcases.com/categories/graphics-2d) |
 | Author | [@Google](https://x.com/Google) |
-| Original post | 12.1k views · 57 likes · 3 reposts · 6 bookmarks · 2 replies (as of 2026-12-09) |
+| Original post | 12k views · 57 likes · 3 reposts · 6 bookmarks · 2 replies (as of 2026-12-08) |
 
 ## Output
 

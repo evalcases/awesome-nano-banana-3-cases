@@ -2,7 +2,7 @@
 
 > ▶ **See it on VibeBench:** https://www.evalcases.com/cases/pankajkumar-nano-banana-3-crazy-gens-2130353393621487638
 
-Pankaj posted 11 Nano Banana 3 images at once, covering several subjects.
+Pankaj 一口气贴出 11 张 Nano Banana 3 生成图，覆盖多种题材。
 
 | | |
 |---|---|
@@ -10,6 +10,12 @@ Pankaj posted 11 Nano Banana 3 images at once, covering several subjects.
 | Category | [Other](https://www.evalcases.com/categories/other) |
 | Author | [@pankajkumar_dev](https://x.com/pankajkumar_dev) |
 | Original post | 5.3k views · 54 likes · 0 reposts · 9 bookmarks · 9 replies (as of 2026-12-09) |
+
+## Prompt
+
+```text
+Some crazy generations I made with Nano Banana 3
+```
 
 ## Output
 

@@ -1,0 +1,23 @@
+# Nano Banana 3 launch: isolate, layers, transparent backgrounds
+
+> ▶ **See it on VibeBench:** https://www.evalcases.com/cases/googledeepmind-nano-banana-3-launch-2130347348953845824
+
+Google DeepMind launches Nano Banana 3 with a demo of step-by-step object isolation, layer splits, and transparent backgrounds.
+
+| | |
+|---|---|
+| Model | [Nano Banana 3](../README.md) |
+| Category | [2D graphics](https://www.evalcases.com/categories/graphics-2d) |
+| Author | [@GoogleDeepMind](https://x.com/GoogleDeepMind) |
+| Original post | 305k views · 7.6k likes · 590 reposts · 1.5k bookmarks · 248 replies (as of 2026-12-08) |
+
+## Output
+
+[![Nano Banana 3 launch: isolate, layers, transparent backgrounds — watch on VibeBench](https://files.evalcases.com/cases/googledeepmind-nano-banana-3-launch-2130347348953845824/x-image-1573b7654722.jpg)](https://www.evalcases.com/cases/googledeepmind-nano-banana-3-launch-2130347348953845824)
+
+▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/googledeepmind-nano-banana-3-launch-2130347348953845824)
+
+---
+[Original post](https://x.com/GoogleDeepMind/status/2130347348953845824) by @GoogleDeepMind · added to VibeBench on 2026-12-08 · [View on evalcases.com](https://www.evalcases.com/cases/googledeepmind-nano-banana-3-launch-2130347348953845824)
+
+_The prompt and output belong to the original author. Want it removed? [Open an issue](https://github.com/evalcases/awesome-nano-banana-3-cases/issues/new)._

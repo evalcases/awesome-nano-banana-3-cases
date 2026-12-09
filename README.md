@@ -33,17 +33,17 @@ Why open the gallery?
 
 | | This README | [evalcases.com](https://www.evalcases.com/models/nano-banana-3) |
 |---------|--------------|---------------------|
-| 🎨 What's included | 14 curated writeups | 95 Nano Banana 3 cases on the model page (checked December 9, 2026) |
+| 🎨 What's included | 18 curated writeups | 95 Nano Banana 3 cases on the model page (checked December 9, 2026) |
 | 🔍 Find a case | Preview grid and table of contents | Model page with category counts |
 | ▶️ Watch or run | Link on every case | Open the case to watch the output or run it |
-| ⚖️ Compare models | Two side-by-side posts below | Multi-model comparisons on the same case |
+| ⚖️ Compare models | Three side-by-side posts below | Multi-model comparisons on the same case |
 | 🏷️ Categories | Sections in this file | Category pages across VibeBench |
 
 ### Preview
 
 The posts VibeBench kept for this list. A preview opens the case on evalcases.com. A title opens the case file in this repo.
 
-#### Cases (12)
+#### Cases (15)
 
 <table>
 <tr>
@@ -64,27 +64,35 @@ The posts VibeBench kept for this list. A preview opens the case on evalcases.co
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/runwayml-nano-banana-3-2130350896899035367"><img src="assets/thumbs/runwayml-nano-banana-3-2130350896899035367.jpg" width="200" alt="Runway ships Nano Banana 3 with 8K, layers, and SVG"></a><br><a href="cases/runwayml-nano-banana-3-2130350896899035367.md">Runway ships Nano Banana 3 with 8K, layers, and SVG</a> · 👍 76</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/google-nano-banana-3-layers-2130348008009089133"><img src="assets/thumbs/google-nano-banana-3-layers-2130348008009089133.jpg" width="200" alt="Nano Banana 3 splits flat images into editable layers"></a><br><a href="cases/google-nano-banana-3-layers-2130348008009089133.md">Nano Banana 3 splits flat images into editable layers</a> · 👍 82</td>
 </tr>
+<tr>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/google-nano-banana-3-quality-2130348016280224204"><img src="assets/thumbs/google-nano-banana-3-quality-2130348016280224204.jpg" width="200" alt="Nano Banana 3 multi-turn quality and character consistency"></a><br><a href="cases/google-nano-banana-3-quality-2130348016280224204.md">Nano Banana 3 multi-turn quality and character consistency</a> · 👍 57</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/devops-nk-nano-banana-3-photoreal-2130357098307571919"><img src="assets/thumbs/devops-nk-nano-banana-3-photoreal-2130357098307571919.jpg" width="200" alt="Photoreal crowd scene that made the poster say we're cooked"></a><br><a href="cases/devops-nk-nano-banana-3-photoreal-2130357098307571919.md">Photoreal crowd scene that made the poster say we're cooked</a> · 👍 54</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/pankajkumar-nano-banana-3-crazy-gens-2130353393621487638"><img src="assets/thumbs/pankajkumar-nano-banana-3-crazy-gens-2130353393621487638.jpg" width="200" alt="Eleven wild Nano Banana 3 generations in one drop"></a><br><a href="cases/pankajkumar-nano-banana-3-crazy-gens-2130353393621487638.md">Eleven wild Nano Banana 3 generations in one drop</a> · 👍 54</td>
+</tr>
 </table>
 
-#### Comparisons (2)
+#### Comparisons (3)
 
 <table>
 <tr>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/timjayas-nano-banana-3-vs-gpt-arena-2130201941829689541"><img src="assets/thumbs/timjayas-nano-banana-3-vs-gpt-arena-2130201941829689541.jpg" width="200" alt="Arena first output: Nano Banana 3 vs GPT Image 2.6"></a><br><a href="comparisons/timjayas-nano-banana-3-vs-gpt-arena-2130201941829689541.md">Arena first output: Nano Banana 3 vs GPT Image 2.6</a> · 👍 299</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/luminabench-nano-banana-3-vs-gpt-2130346171570814993"><img src="assets/thumbs/luminabench-nano-banana-3-vs-gpt-2130346171570814993.jpg" width="200" alt="Nano Banana 3 vs GPT Image 2.6 same prompt"></a><br><a href="comparisons/luminabench-nano-banana-3-vs-gpt-2130346171570814993.md">Nano Banana 3 vs GPT Image 2.6 same prompt</a> · 👍 249</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/halukik-nano-banana-3-vs-gpt-cafe-snap-2130448042172289220"><img src="assets/thumbs/halukik-nano-banana-3-vs-gpt-cafe-snap-2130448042172289220.jpg" width="200" alt="Cafe snap: Nano Banana 3 vs ChatGPT Images 2.6"></a><br><a href="comparisons/halukik-nano-banana-3-vs-gpt-cafe-snap-2130448042172289220.md">Cafe snap: Nano Banana 3 vs ChatGPT Images 2.6</a> · 👍 26</td>
 </tr>
 </table>
 
 ### 🏷️ Browse by Category
 
 - **In this README**
-  - [2D graphics](#graphics-2d) — 9 cases
+  - [2D graphics](#graphics-2d) — 10 cases
   - [3D objects](#object-3d) — 1 case
-  - [Other](#other) — 2 cases
-  - [Comparisons](#comparison) — 2 cases
+  - [3D worlds](#world-3d) — 1 case
+  - [Other](#other) — 3 cases
+  - [Comparisons](#comparison) — 3 cases
 - **Category pages on VibeBench** (all models)
   - [2D graphics](https://www.evalcases.com/categories/graphics-2d)
   - [3D objects](https://www.evalcases.com/categories/object-3d)
+  - [3D worlds](https://www.evalcases.com/categories/world-3d)
   - [Other](https://www.evalcases.com/categories/other)
   - [Comparisons](https://www.evalcases.com/categories/comparison)
 
@@ -149,9 +157,9 @@ Standard-tier prices stored on the Nano Banana 3 model record:
 
 | Metric | Count |
 |--------|-------|
-| 📝 Cases in this README | **14** |
-| 🖼️ Launch and demo posts | **12** |
-| ⚖️ Head-to-head comparisons | **2** |
+| 📝 Cases in this README | **18** |
+| 🖼️ Launch and demo posts | **15** |
+| ⚖️ Head-to-head comparisons | **3** |
 | 🌐 Cases on the VibeBench model page | **95** |
 | 🎨 2D graphics on the model page | **78** |
 | 📦 3D objects on the model page | **8** |
@@ -168,7 +176,7 @@ The same model page showed 0 cases in Games, Animation & video, and Simulations 
 
 ## 🔥 Featured Cases
 
-> ⭐ The four highest-liked posts in this list, plus both Nano Banana 3 vs GPT Image 2.6 comparisons. Like counts are the snapshots in the case files. Each preview jumps to that case's full card.
+> ⭐ The four highest-liked posts in this list, plus the two highest-liked Nano Banana 3 vs GPT Image 2.6 comparisons. Like counts are the snapshots in the case files. Each preview jumps to that case's full card.
 
 <table>
 <tr>
@@ -550,11 +558,50 @@ The original post shares the output below. A separate reusable prompt was not pa
 
 ---
 
+<a id="google-nano-banana-3-quality-2130348016280224204"></a>
+
+### No. 10: 2D graphics - Nano Banana 3 multi-turn quality and character consistency
+
+![Category](https://img.shields.io/badge/Category-2D%20graphics-blue)
+![Video](https://img.shields.io/badge/%E2%96%B6-Video-red)
+
+#### 📖 Description
+
+Google demo of Nano Banana 3 richer lighting, finer textures, recognizable characters across edits, and upscaling up to 4K/8K.
+
+#### 📝 Prompt
+
+The original post shares the output below. A separate reusable prompt was not part of that post.
+
+#### 🖼️ Generated Images
+
+##### Image 1
+
+<div align="center">
+<a href="https://www.evalcases.com/cases/google-nano-banana-3-quality-2130348016280224204"><img src="https://files.evalcases.com/cases/google-nano-banana-3-quality-2130348016280224204/x-image-b476e86ef083.jpg" width="700" alt="Nano Banana 3 multi-turn quality and character consistency - Image 1"></a>
+</div>
+
+▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/google-nano-banana-3-quality-2130348016280224204)
+
+#### 📌 Details
+
+- **Author:** [@Google](https://x.com/Google)
+- **Source:** [X post](https://x.com/Google/status/2130348016280224204)
+- **Published:** December 8, 2026
+- **Added to VibeBench:** 2026-12-08
+- **Original post:** 12.1k views · 57 likes · 3 reposts · 6 bookmarks · 2 replies (as of 2026-12-09)
+- **Category:** [2D graphics](https://www.evalcases.com/categories/graphics-2d)
+- **Case file:** [cases/google-nano-banana-3-quality-2130348016280224204.md](cases/google-nano-banana-3-quality-2130348016280224204.md)
+
+**[👉 Watch or run on VibeBench →](https://www.evalcases.com/cases/google-nano-banana-3-quality-2130348016280224204)**
+
+---
+
 <a id="object-3d"></a>
 
 <a id="fayequepeerzade-nano-banana-3-realism-2130141396288074048"></a>
 
-### No. 10: 3D objects - Nano Banana 3 realism test details
+### No. 11: 3D objects - Nano Banana 3 realism test details
 
 ![Category](https://img.shields.io/badge/Category-3D%20objects-blue)
 
@@ -594,11 +641,49 @@ The original post shares the output below. A separate reusable prompt was not pa
 
 ---
 
+<a id="world-3d"></a>
+
+<a id="devops-nk-nano-banana-3-photoreal-2130357098307571919"></a>
+
+### No. 12: 3D worlds - Photoreal crowd scene that made the poster say we're cooked
+
+![Category](https://img.shields.io/badge/Category-3D%20worlds-blue)
+
+#### 📖 Description
+
+Nandkishor 用 Nano Banana 3 生成一张高逼真人群场景图。
+
+#### 📝 Prompt
+
+The original post shares the output below. A separate reusable prompt was not part of that post.
+
+#### 🖼️ Generated Images
+
+##### Image 1
+
+<div align="center">
+<a href="https://www.evalcases.com/cases/devops-nk-nano-banana-3-photoreal-2130357098307571919"><img src="https://files.evalcases.com/cases/devops-nk-nano-banana-3-photoreal-2130357098307571919/x-image-fa2e65d2a64a.jpg" width="700" alt="Photoreal crowd scene that made the poster say we're cooked - Image 1"></a>
+</div>
+
+#### 📌 Details
+
+- **Author:** [@devops_nk](https://x.com/devops_nk)
+- **Source:** [X post](https://x.com/devops_nk/status/2130357098307571919)
+- **Published:** December 8, 2026
+- **Added to VibeBench:** 2026-12-09
+- **Original post:** 5.1k views · 54 likes · 4 reposts · 15 bookmarks · 8 replies (as of 2026-12-09)
+- **Category:** [3D worlds](https://www.evalcases.com/categories/world-3d)
+- **Case file:** [cases/devops-nk-nano-banana-3-photoreal-2130357098307571919.md](cases/devops-nk-nano-banana-3-photoreal-2130357098307571919.md)
+
+**[👉 Watch or run on VibeBench →](https://www.evalcases.com/cases/devops-nk-nano-banana-3-photoreal-2130357098307571919)**
+
+---
+
 <a id="other"></a>
 
 <a id="pankajkumar-nano-banana-3-outputs-2130220589290029274"></a>
 
-### No. 11: Other - Early Nano Banana 3 output samples
+### No. 13: Other - Early Nano Banana 3 output samples
 
 ![Category](https://img.shields.io/badge/Category-Other-lightgrey)
 
@@ -640,7 +725,7 @@ The original post shares the output below. A separate reusable prompt was not pa
 
 <a id="fayequepeerzade-nano-banana-3-first-2130139435329331537"></a>
 
-### No. 12: Other - First Arena-routed Nano Banana 3 output
+### No. 14: Other - First Arena-routed Nano Banana 3 output
 
 ![Category](https://img.shields.io/badge/Category-Other-lightgrey)
 
@@ -680,11 +765,107 @@ The original post shares the output below. A separate reusable prompt was not pa
 
 ---
 
+<a id="pankajkumar-nano-banana-3-crazy-gens-2130353393621487638"></a>
+
+### No. 15: Other - Eleven wild Nano Banana 3 generations in one drop
+
+![Category](https://img.shields.io/badge/Category-Other-lightgrey)
+
+#### 📖 Description
+
+Pankaj 一口气贴出 11 张 Nano Banana 3 生成图，覆盖多种题材。
+
+#### 📝 Prompt
+
+The original post shares the output below. A separate reusable prompt was not part of that post.
+
+#### 🖼️ Generated Images
+
+##### Image 1
+
+<div align="center">
+<a href="https://www.evalcases.com/cases/pankajkumar-nano-banana-3-crazy-gens-2130353393621487638"><img src="https://files.evalcases.com/cases/pankajkumar-nano-banana-3-crazy-gens-2130353393621487638/x-image-cad90468f125.jpg" width="700" alt="Eleven wild Nano Banana 3 generations in one drop - Image 1"></a>
+</div>
+
+##### Image 2
+
+<div align="center">
+<a href="https://www.evalcases.com/cases/pankajkumar-nano-banana-3-crazy-gens-2130353393621487638"><img src="https://files.evalcases.com/cases/pankajkumar-nano-banana-3-crazy-gens-2130353393621487638/x-image-cbb6d0657f99.jpg" width="700" alt="Eleven wild Nano Banana 3 generations in one drop - Image 2"></a>
+</div>
+
+##### Image 3
+
+<div align="center">
+<a href="https://www.evalcases.com/cases/pankajkumar-nano-banana-3-crazy-gens-2130353393621487638"><img src="https://files.evalcases.com/cases/pankajkumar-nano-banana-3-crazy-gens-2130353393621487638/x-image-57165668bbf3.jpg" width="700" alt="Eleven wild Nano Banana 3 generations in one drop - Image 3"></a>
+</div>
+
+##### Image 4
+
+<div align="center">
+<a href="https://www.evalcases.com/cases/pankajkumar-nano-banana-3-crazy-gens-2130353393621487638"><img src="https://files.evalcases.com/cases/pankajkumar-nano-banana-3-crazy-gens-2130353393621487638/x-image-0d185bd4780f.jpg" width="700" alt="Eleven wild Nano Banana 3 generations in one drop - Image 4"></a>
+</div>
+
+##### Image 5
+
+<div align="center">
+<a href="https://www.evalcases.com/cases/pankajkumar-nano-banana-3-crazy-gens-2130353393621487638"><img src="https://files.evalcases.com/cases/pankajkumar-nano-banana-3-crazy-gens-2130353393621487638/x-image-9629b33a39d8.jpg" width="700" alt="Eleven wild Nano Banana 3 generations in one drop - Image 5"></a>
+</div>
+
+##### Image 6
+
+<div align="center">
+<a href="https://www.evalcases.com/cases/pankajkumar-nano-banana-3-crazy-gens-2130353393621487638"><img src="https://files.evalcases.com/cases/pankajkumar-nano-banana-3-crazy-gens-2130353393621487638/x-image-2d65a383229c.jpg" width="700" alt="Eleven wild Nano Banana 3 generations in one drop - Image 6"></a>
+</div>
+
+##### Image 7
+
+<div align="center">
+<a href="https://www.evalcases.com/cases/pankajkumar-nano-banana-3-crazy-gens-2130353393621487638"><img src="https://files.evalcases.com/cases/pankajkumar-nano-banana-3-crazy-gens-2130353393621487638/x-image-2f5574663766.jpg" width="700" alt="Eleven wild Nano Banana 3 generations in one drop - Image 7"></a>
+</div>
+
+##### Image 8
+
+<div align="center">
+<a href="https://www.evalcases.com/cases/pankajkumar-nano-banana-3-crazy-gens-2130353393621487638"><img src="https://files.evalcases.com/cases/pankajkumar-nano-banana-3-crazy-gens-2130353393621487638/x-image-18f94ae10467.jpg" width="700" alt="Eleven wild Nano Banana 3 generations in one drop - Image 8"></a>
+</div>
+
+##### Image 9
+
+<div align="center">
+<a href="https://www.evalcases.com/cases/pankajkumar-nano-banana-3-crazy-gens-2130353393621487638"><img src="https://files.evalcases.com/cases/pankajkumar-nano-banana-3-crazy-gens-2130353393621487638/x-image-78d6a2bd3910.jpg" width="700" alt="Eleven wild Nano Banana 3 generations in one drop - Image 9"></a>
+</div>
+
+##### Image 10
+
+<div align="center">
+<a href="https://www.evalcases.com/cases/pankajkumar-nano-banana-3-crazy-gens-2130353393621487638"><img src="https://files.evalcases.com/cases/pankajkumar-nano-banana-3-crazy-gens-2130353393621487638/x-image-f10de78db51b.jpg" width="700" alt="Eleven wild Nano Banana 3 generations in one drop - Image 10"></a>
+</div>
+
+##### Image 11
+
+<div align="center">
+<a href="https://www.evalcases.com/cases/pankajkumar-nano-banana-3-crazy-gens-2130353393621487638"><img src="https://files.evalcases.com/cases/pankajkumar-nano-banana-3-crazy-gens-2130353393621487638/x-image-5aaecfaf4834.jpg" width="700" alt="Eleven wild Nano Banana 3 generations in one drop - Image 11"></a>
+</div>
+
+#### 📌 Details
+
+- **Author:** [@pankajkumar_dev](https://x.com/pankajkumar_dev)
+- **Source:** [X post](https://x.com/pankajkumar_dev/status/2130353393621487638)
+- **Published:** December 8, 2026
+- **Added to VibeBench:** 2026-12-09
+- **Original post:** 5.3k views · 54 likes · 0 reposts · 9 bookmarks · 9 replies (as of 2026-12-09)
+- **Category:** [Other](https://www.evalcases.com/categories/other)
+- **Case file:** [cases/pankajkumar-nano-banana-3-crazy-gens-2130353393621487638.md](cases/pankajkumar-nano-banana-3-crazy-gens-2130353393621487638.md)
+
+**[👉 Watch or run on VibeBench →](https://www.evalcases.com/cases/pankajkumar-nano-banana-3-crazy-gens-2130353393621487638)**
+
+---
+
 <a id="comparison"></a>
 
 <a id="timjayas-nano-banana-3-vs-gpt-arena-2130201941829689541"></a>
 
-### No. 13: Comparisons - Arena first output: Nano Banana 3 vs GPT Image 2.6
+### No. 16: Comparisons - Arena first output: Nano Banana 3 vs GPT Image 2.6
 
 ![Comparison](https://img.shields.io/badge/Comparison-vs%20GPT%20Image%202.6-orange)
 
@@ -735,7 +916,7 @@ The original post shares the output below. A separate reusable prompt was not pa
 
 <a id="luminabench-nano-banana-3-vs-gpt-2130346171570814993"></a>
 
-### No. 14: Comparisons - Nano Banana 3 vs GPT Image 2.6 same prompt
+### No. 17: Comparisons - Nano Banana 3 vs GPT Image 2.6 same prompt
 
 ![Comparison](https://img.shields.io/badge/Comparison-vs%20GPT%20Image%202.6-orange)
 
@@ -784,13 +965,59 @@ The original post shares the output below. A separate reusable prompt was not pa
 
 ---
 
+<a id="halukik-nano-banana-3-vs-gpt-cafe-snap-2130448042172289220"></a>
+
+### No. 18: Comparisons - Cafe snap: Nano Banana 3 vs ChatGPT Images 2.6
+
+![Language-JA](https://img.shields.io/badge/Language-JA-blue)
+![Comparison](https://img.shields.io/badge/Comparison-vs%20GPT%20Image%202.6-orange)
+
+#### 📖 Description
+
+同提示词喫茶店快照左右对比，左 NB3、右 ChatGPT Images 2.6。
+
+#### 📝 Prompt
+
+```
+喫茶店のスナップ写真
+```
+
+#### 🖼️ Generated Images
+
+##### Image 1
+
+<div align="center">
+<a href="https://www.evalcases.com/cases/halukik-nano-banana-3-vs-gpt-cafe-snap-2130448042172289220"><img src="https://files.evalcases.com/cases/halukik-nano-banana-3-vs-gpt-cafe-snap-2130448042172289220/x-image-297ce67ba312.jpg" width="700" alt="Cafe snap: Nano Banana 3 vs ChatGPT Images 2.6 - Image 1"></a>
+</div>
+
+##### Image 2
+
+<div align="center">
+<a href="https://www.evalcases.com/cases/halukik-nano-banana-3-vs-gpt-cafe-snap-2130448042172289220"><img src="https://files.evalcases.com/cases/halukik-nano-banana-3-vs-gpt-cafe-snap-2130448042172289220/x-image-c9f1263d913c.jpg" width="700" alt="Cafe snap: Nano Banana 3 vs ChatGPT Images 2.6 - Image 2"></a>
+</div>
+
+#### 📌 Details
+
+- **Author:** [@halukik_0520](https://x.com/halukik_0520)
+- **Source:** [X post](https://x.com/halukik_0520/status/2130448042172289220)
+- **Published:** December 8, 2026
+- **Added to VibeBench:** 2026-12-09
+- **Original post:** 10.4k views · 26 likes · 4 reposts · 16 bookmarks · 3 replies (as of 2026-12-09)
+- **Category:** [Comparisons](https://www.evalcases.com/categories/comparison)
+- **Models:** [Nano Banana 3](https://www.evalcases.com/models/nano-banana-3) vs [GPT Image 2.6](https://www.evalcases.com/models/gpt-image-2-6)
+- **Case file:** [comparisons/halukik-nano-banana-3-vs-gpt-cafe-snap-2130448042172289220.md](comparisons/halukik-nano-banana-3-vs-gpt-cafe-snap-2130448042172289220.md)
+
+**[👉 Watch or run on VibeBench →](https://www.evalcases.com/cases/halukik-nano-banana-3-vs-gpt-cafe-snap-2130448042172289220)**
+
+---
+
 ## 📚 More Cases on VibeBench
 
 <div align="center">
 
 ### 🎯 The model page has the wider set
 
-This README currently documents **14** cases. Rechecked December 9, 2026: the Nano Banana 3 model page still lists **95** cases. The bar for what gets in is below.
+This README currently documents **18** cases. Rechecked December 9, 2026: the Nano Banana 3 model page still lists **95** cases. The bar for what gets in is below.
 
 **[👉 View all Nano Banana 3 cases on VibeBench](https://www.evalcases.com/models/nano-banana-3)**
 

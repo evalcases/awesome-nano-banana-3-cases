@@ -7,7 +7,7 @@
 The best real-world Nano Banana 3 outputs people posted, picked by [EvalCases](https://www.evalcases.com). Click a preview to watch or run the case on evalcases.com; click a title for its context, prompt (when the author shared it) and output.
 
 **Vendor:** Google  
-**Released:** 2026-12-08  
+**Released:** 2026-12-07  
 **On EvalCases:** https://www.evalcases.com/models/nano-banana-3
 
 ## Cases (18)

@@ -9,7 +9,7 @@
 | Model | [Nano Banana 3](../README.md) |
 | Category | [image-other](https://www.evalcases.com/categories/image-other) |
 | Author | [@NanoBanana](https://x.com/NanoBanana) |
-| Original post | 109k views · 2.8k likes · 221 reposts · 646 bookmarks · 104 replies (as of 2026-12-08) |
+| Original post | 1.3M views · 19k likes · 1.7k reposts · 5.4k bookmarks · 490 replies (as of 2026-12-11) |
 
 ## Output
 

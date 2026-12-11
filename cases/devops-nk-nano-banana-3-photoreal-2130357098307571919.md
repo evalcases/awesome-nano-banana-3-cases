@@ -7,7 +7,7 @@ Nandkishor 用 Nano Banana 3 生成一张高逼真人群场景图。
 | | |
 |---|---|
 | Model | [Nano Banana 3](../README.md) |
-| Category | [image-other](https://www.evalcases.com/categories/image-other) |
+| Category | [image-design-typography](https://www.evalcases.com/categories/image-design-typography) |
 | Author | [@devops_nk](https://x.com/devops_nk) |
 | Original post | 5.1k views · 54 likes · 4 reposts · 15 bookmarks · 8 replies (as of 2026-12-09) |
 

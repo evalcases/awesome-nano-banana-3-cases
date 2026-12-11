@@ -7,9 +7,9 @@ Google DeepMind launches Nano Banana 3 with a demo of step-by-step object isolat
 | | |
 |---|---|
 | Model | [Nano Banana 3](../README.md) |
-| Category | [image-other](https://www.evalcases.com/categories/image-other) |
+| Category | [image-portrait-fashion](https://www.evalcases.com/categories/image-portrait-fashion) |
 | Author | [@GoogleDeepMind](https://x.com/GoogleDeepMind) |
-| Original post | 305k views · 7.6k likes · 590 reposts · 1.5k bookmarks · 248 replies (as of 2026-12-08) |
+| Original post | 7.6M views · 39k likes · 3.4k reposts · 15k bookmarks · 1k replies (as of 2026-12-11) |
 
 ## Output
 

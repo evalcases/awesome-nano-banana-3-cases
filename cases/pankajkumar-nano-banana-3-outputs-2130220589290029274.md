@@ -9,7 +9,7 @@ Pankaj 放出两张早期 Nano Banana 3 输出样张征求意见。
 | Model | [Nano Banana 3](../README.md) |
 | Category | [image-portrait-fashion](https://www.evalcases.com/categories/image-portrait-fashion) |
 | Author | [@pankajkumar_dev](https://x.com/pankajkumar_dev) |
-| Original post | 15k views · 164 likes · 6 reposts · 28 bookmarks · 21 replies (as of 2026-12-09) |
+| Original post | 16k views · 166 likes · 7 reposts · 28 bookmarks · 21 replies (as of 2026-12-11) |
 
 ## Prompt
 

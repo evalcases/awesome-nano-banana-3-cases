@@ -6,10 +6,10 @@
 
 | | |
 |---|---|
-| Models | [Nano Banana 3](../README.md) vs [GPT Image 2.6](https://www.evalcases.com/models/gpt-image-2-6) |
+| Models | [Nano Banana 3](../README.md) vs [GPT Image 2.6](https://github.com/evalcases/awesome-gpt-image-2-6-cases) |
 | Category | [Comparisons](https://www.evalcases.com/categories/comparison), [image-other](https://www.evalcases.com/categories/image-other) |
 | Author | [@LuminaBench](https://x.com/LuminaBench) |
-| Original post | 17k views · 249 likes · 10 reposts · 27 bookmarks · 19 replies (as of 2026-12-09) |
+| Original post | 19k views · 276 likes · 10 reposts · 27 bookmarks · 21 replies (as of 2026-12-11) |
 
 ## Prompt
 

@@ -9,7 +9,7 @@ Pankaj 一口气贴出 11 张 Nano Banana 3 生成图，覆盖多种题材。
 | Model | [Nano Banana 3](../README.md) |
 | Category | [image-scenery](https://www.evalcases.com/categories/image-scenery) |
 | Author | [@pankajkumar_dev](https://x.com/pankajkumar_dev) |
-| Original post | 5.3k views · 54 likes · 0 reposts · 9 bookmarks · 9 replies (as of 2026-12-09) |
+| Original post | 64k views · 83 likes · 3 reposts · 16 bookmarks · 9 replies (as of 2026-12-11) |
 
 ## Prompt
 

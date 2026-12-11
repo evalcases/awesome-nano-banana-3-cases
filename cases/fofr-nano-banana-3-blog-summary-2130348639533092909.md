@@ -9,7 +9,7 @@ fofr 把官方博客喂给 Nano Banana 3，让它生成一张功能总结信息�
 | Model | [Nano Banana 3](../README.md) |
 | Category | [image-design-typography](https://www.evalcases.com/categories/image-design-typography) |
 | Author | [@fofrAI](https://x.com/fofrAI) |
-| Original post | 14k views · 184 likes · 9 reposts · 44 bookmarks · 12 replies (as of 2026-12-09) |
+| Original post | 18k views · 224 likes · 11 reposts · 58 bookmarks · 14 replies (as of 2026-12-11) |
 
 ## Prompt
 

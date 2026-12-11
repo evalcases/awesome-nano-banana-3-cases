@@ -7,7 +7,7 @@
 | | |
 |---|---|
 | Model | [Nano Banana 3](../README.md) |
-| Category | [image-other](https://www.evalcases.com/categories/image-other) |
+| Category | [image-scenery](https://www.evalcases.com/categories/image-scenery) |
 | Tags | Shader, Three.js |
 | Author | [@MinLiBuilds](https://x.com/MinLiBuilds) |
 | Original post | 13k views · 152 likes · 20 reposts · 159 bookmarks · 17 replies (as of 2026-12-09) |

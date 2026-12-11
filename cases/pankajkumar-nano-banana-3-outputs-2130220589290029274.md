@@ -7,7 +7,7 @@ Pankaj 放出两张早期 Nano Banana 3 输出样张征求意见。
 | | |
 |---|---|
 | Model | [Nano Banana 3](../README.md) |
-| Category | [Other](https://www.evalcases.com/categories/other) |
+| Category | [image-other](https://www.evalcases.com/categories/image-other) |
 | Author | [@pankajkumar_dev](https://x.com/pankajkumar_dev) |
 | Original post | 15k views · 164 likes · 6 reposts · 28 bookmarks · 21 replies (as of 2026-12-09) |
 

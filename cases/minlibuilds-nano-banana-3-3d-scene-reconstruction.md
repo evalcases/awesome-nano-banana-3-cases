@@ -7,7 +7,7 @@
 | | |
 |---|---|
 | Model | [Nano Banana 3](../README.md) |
-| Category | [3D worlds](https://www.evalcases.com/categories/world-3d) |
+| Category | [image-other](https://www.evalcases.com/categories/image-other) |
 | Tags | Shader, Three.js |
 | Author | [@MinLiBuilds](https://x.com/MinLiBuilds) |
 | Original post | 13k views · 152 likes · 20 reposts · 159 bookmarks · 17 replies (as of 2026-12-09) |

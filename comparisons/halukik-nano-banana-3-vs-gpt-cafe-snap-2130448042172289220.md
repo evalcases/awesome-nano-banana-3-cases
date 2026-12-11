@@ -7,7 +7,7 @@
 | | |
 |---|---|
 | Models | [Nano Banana 3](../README.md) vs [GPT Image 2.6](https://www.evalcases.com/models/gpt-image-2-6) |
-| Category | [Comparisons](https://www.evalcases.com/categories/comparison), [Other](https://www.evalcases.com/categories/other) |
+| Category | [Comparisons](https://www.evalcases.com/categories/comparison), [image-other](https://www.evalcases.com/categories/image-other) |
 | Author | [@halukik_0520](https://x.com/halukik_0520) |
 | Original post | 10k views · 26 likes · 4 reposts · 16 bookmarks · 3 replies (as of 2026-12-09) |
 

@@ -7,7 +7,7 @@
 | | |
 |---|---|
 | Model | [Nano Banana 3](../README.md) |
-| Category | [Other](https://www.evalcases.com/categories/other) |
+| Category | [image-other](https://www.evalcases.com/categories/image-other) |
 | Author | [@kapilv3rma](https://x.com/kapilv3rma) |
 | Original post | 6.7k views · 7 likes · 0 reposts · 1 bookmarks · 0 replies (as of 2026-12-09) |
 

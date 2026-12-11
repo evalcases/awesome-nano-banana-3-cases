@@ -7,7 +7,7 @@ Google shows Nano Banana 3 turning a flat image into separate background, object
 | | |
 |---|---|
 | Model | [Nano Banana 3](../README.md) |
-| Category | [2D graphics](https://www.evalcases.com/categories/graphics-2d) |
+| Category | [image-other](https://www.evalcases.com/categories/image-other) |
 | Author | [@Google](https://x.com/Google) |
 | Original post | 5.9k views · 82 likes · 5 reposts · 12 bookmarks · 1 replies (as of 2026-12-08) |
 

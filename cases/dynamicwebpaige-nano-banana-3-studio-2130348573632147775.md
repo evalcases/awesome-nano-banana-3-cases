@@ -7,7 +7,7 @@ Paige Bailey demos a quick studio for Nano Banana 3 native transparent PNGs and 
 | | |
 |---|---|
 | Model | [Nano Banana 3](../README.md) |
-| Category | [2D graphics](https://www.evalcases.com/categories/graphics-2d) |
+| Category | [image-other](https://www.evalcases.com/categories/image-other) |
 | Author | [@DynamicWebPaige](https://x.com/DynamicWebPaige) |
 | Original post | 4k views · 80 likes · 3 reposts · 26 bookmarks · 9 replies (as of 2026-12-08) |
 

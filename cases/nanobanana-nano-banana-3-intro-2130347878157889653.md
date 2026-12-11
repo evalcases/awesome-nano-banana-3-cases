@@ -7,7 +7,7 @@
 | | |
 |---|---|
 | Model | [Nano Banana 3](../README.md) |
-| Category | [2D graphics](https://www.evalcases.com/categories/graphics-2d) |
+| Category | [image-other](https://www.evalcases.com/categories/image-other) |
 | Author | [@NanoBanana](https://x.com/NanoBanana) |
 | Original post | 109k views · 2.8k likes · 221 reposts · 646 bookmarks · 104 replies (as of 2026-12-08) |
 

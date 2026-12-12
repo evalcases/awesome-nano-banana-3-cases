@@ -9,7 +9,7 @@ Google demo of Nano Banana 3 richer lighting, finer textures, recognizable chara
 | Model | [Nano Banana 3](../README.md) |
 | Category | [image-portrait-fashion](https://www.evalcases.com/categories/image-portrait-fashion) |
 | Author | [@Google](https://x.com/Google) |
-| Original post | 31k views · 133 likes · 4 reposts · 17 bookmarks · 6 replies (as of 2026-12-11) |
+| Original post | 31k views · 134 likes · 4 reposts · 17 bookmarks · 6 replies (as of 2026-12-12) |
 
 ## Output
 

@@ -9,7 +9,7 @@
 | Model | [Nano Banana 3](../README.md) |
 | Category | [image-scenery](https://www.evalcases.com/categories/image-scenery) |
 | Author | [@NanoBanana](https://x.com/NanoBanana) |
-| Original post | 1.3M views · 19k likes · 1.7k reposts · 5.4k bookmarks · 490 replies (as of 2026-12-11) |
+| Original post | 1.3M views · 19k likes · 1.7k reposts · 5.4k bookmarks · 494 replies (as of 2026-12-12) |
 
 ## Output
 

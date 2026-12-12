@@ -9,7 +9,7 @@ Google shows Nano Banana 3 turning a flat image into separate background, object
 | Model | [Nano Banana 3](../README.md) |
 | Category | [image-product-still](https://www.evalcases.com/categories/image-product-still) |
 | Author | [@Google](https://x.com/Google) |
-| Original post | 26k views · 176 likes · 9 reposts · 34 bookmarks · 4 replies (as of 2026-12-11) |
+| Original post | 26k views · 180 likes · 9 reposts · 35 bookmarks · 4 replies (as of 2026-12-12) |
 
 ## Output
 

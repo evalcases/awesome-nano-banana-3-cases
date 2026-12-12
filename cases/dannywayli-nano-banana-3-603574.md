@@ -9,7 +9,7 @@
 | Model | [Nano Banana 3](../README.md) |
 | Category | [image-portrait-fashion](https://www.evalcases.com/categories/image-portrait-fashion) |
 | Author | [@dannywayli](https://x.com/dannywayli) |
-| Original post | 4.1k views · 44 likes · 0 reposts · 28 bookmarks · 3 replies (as of 2026-12-11) |
+| Original post | 5.2k views · 46 likes · 0 reposts · 28 bookmarks · 3 replies (as of 2026-12-12) |
 
 ## Prompt
 

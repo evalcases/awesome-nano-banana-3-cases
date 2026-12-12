@@ -9,7 +9,7 @@ nicdunz 用 Nano Banana 3 生成一组「从未发生过的度假胶卷」。
 | Model | [Nano Banana 3](../README.md) |
 | Category | [image-scenery](https://www.evalcases.com/categories/image-scenery) |
 | Author | [@nicdunz](https://x.com/nicdunz) |
-| Original post | 64k views · 56 likes · 3 reposts · 16 bookmarks · 5 replies (as of 2026-12-11) |
+| Original post | 67k views · 58 likes · 3 reposts · 17 bookmarks · 6 replies (as of 2026-12-12) |
 
 ## Prompt
 

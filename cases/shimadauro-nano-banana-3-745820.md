@@ -9,7 +9,7 @@
 | Model | [Nano Banana 3](../README.md) |
 | Category | [image-illustration-character](https://www.evalcases.com/categories/image-illustration-character) |
 | Author | [@shimadauro](https://x.com/shimadauro) |
-| Original post | 642 views · 52 likes · 5 reposts · 6 bookmarks · 2 replies (as of 2026-12-09) |
+| Original post | 1.6k views · 103 likes · 7 reposts · 18 bookmarks · 3 replies (as of 2026-12-11) |
 
 ## Output
 

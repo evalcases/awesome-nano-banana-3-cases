@@ -9,7 +9,7 @@
 | Model | [Nano Banana 3](../README.md) |
 | Category | [image-portrait-fashion](https://www.evalcases.com/categories/image-portrait-fashion) |
 | Author | [@ichardrv](https://x.com/ichardrv) |
-| Original post | 76k views · 406 likes · 18 reposts · 248 bookmarks · 21 replies (as of 2026-12-13) |
+| Original post | 76k views · 405 likes · 19 reposts · 247 bookmarks · 21 replies (as of 2026-12-14) |
 
 ## Output
 

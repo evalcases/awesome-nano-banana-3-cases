@@ -9,7 +9,7 @@ Roberto Nickson shares early testing of Nano Banana 3 covering layering/masking,
 | Model | [Nano Banana 3](../README.md) |
 | Category | [image-design-typography](https://www.evalcases.com/categories/image-design-typography) |
 | Author | [@rpnickson](https://x.com/rpnickson) |
-| Original post | 28k views · 212 likes · 4 reposts · 143 bookmarks · 18 replies (as of 2026-12-14) |
+| Original post | 28k views · 212 likes · 4 reposts · 144 bookmarks · 18 replies (as of 2026-12-15) |
 
 ## Output
 

@@ -9,7 +9,7 @@ A ZAVERI try-on page: a woman in an off-shoulder red velvet top beside maang tik
 | Model | [Nano Banana 3](../README.md) |
 | Category | [image-portrait-fashion](https://www.evalcases.com/categories/image-portrait-fashion) |
 | Author | [@i](https://x.com/i) |
-| Original post | 14k views · 253 likes · 16 reposts · 189 bookmarks · 28 replies (as of 2026-12-14) |
+| Original post | 22k views · 362 likes · 19 reposts · 290 bookmarks · 38 replies (as of 2026-12-15) |
 
 ## Output
 

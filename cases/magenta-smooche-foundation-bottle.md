@@ -9,7 +9,7 @@ Matte magenta cosmetic bottle labeled SMOOCHE Color Changing Foundation nestled 
 | Model | [Nano Banana 3](../README.md) |
 | Category | [image-product-still](https://www.evalcases.com/categories/image-product-still) |
 | Author | [@i](https://x.com/i) |
-| Original post | 13k views · 267 likes · 9 reposts · 200 bookmarks · 15 replies (as of 2026-12-14) |
+| Original post | 39k views · 521 likes · 19 reposts · 399 bookmarks · 30 replies (as of 2026-12-15) |
 
 ## Output
 

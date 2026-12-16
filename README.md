@@ -10,7 +10,7 @@ The best real-world Nano Banana 3 outputs people posted, picked by [EvalCases](h
 **Released:** 2026-12-07  
 **On EvalCases:** https://www.evalcases.com/models/nano-banana-3
 
-## Cases (48)
+## Cases (49)
 
 <table>
 <tr>
@@ -84,6 +84,9 @@ The best real-world Nano Banana 3 outputs people posted, picked by [EvalCases](h
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/sktgt1016-nano-banana-3-239571"><img src="assets/thumbs/sktgt1016-nano-banana-3-239571.jpg" width="200" alt="nanobanana3が出たっていうので例によって姉妹さんの参照画像渡してムチャブリ漫画を作ってもらいました😋 『学園ドタバタコメディの恋愛系ストーリー少女漫画を4ページ描いてみて…"></a><br><a href="cases/sktgt1016-nano-banana-3-239571.md">nanobanana3が出たっていうので例によって姉妹さんの参照画像渡してムチャブリ漫画を作ってもらいました😋 『学園ドタバタコメディの恋愛系ストーリー少女漫画を4ページ描いてみて…</a> · 👍 72</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/john-my07-nano-banana-3-929729"><img src="assets/thumbs/john-my07-nano-banana-3-929729.jpg" width="200" alt="Nano Banana 3 on Gemini App"></a><br><a href="cases/john-my07-nano-banana-3-929729.md">Nano Banana 3 on Gemini App</a> · 👍 52</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/rya-nooo-nano-banana-3-805104"><img src="assets/thumbs/rya-nooo-nano-banana-3-805104.jpg" width="200" alt="nano banana 3 is out and i have a test for it. still mixels and fake pixel art, am i usi…"></a><br><a href="cases/rya-nooo-nano-banana-3-805104.md">nano banana 3 is out and i have a test for it. still mixels and fake pixel art, am i usi…</a> · 👍 31</td>
+</tr>
+<tr>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/black-werewolf-crouching-on-white-ground"><img src="assets/thumbs/black-werewolf-crouching-on-white-ground.jpg" width="200" alt="Black werewolf crouching on white ground"></a><br><a href="cases/black-werewolf-crouching-on-white-ground.md">Black werewolf crouching on white ground</a> · 👍 3</td>
 </tr>
 </table>
 

@@ -9,7 +9,7 @@ Kris Kashtanova 用 Nano Banana 3（Firefly）生成一张以假乱真的人像�
 | Model | [Nano Banana 3](../README.md) |
 | Category | [image-design-typography](https://www.evalcases.com/categories/image-design-typography) |
 | Author | [@icreatelife](https://x.com/icreatelife) |
-| Original post | 3.6k views · 75 likes · 5 reposts · 2 bookmarks · 8 replies (as of 2026-12-15) |
+| Original post | 3.6k views · 75 likes · 5 reposts · 2 bookmarks · 8 replies (as of 2026-12-16) |
 
 ## Prompt
 

@@ -10,7 +10,7 @@ The best real-world Nano Banana 3 outputs people posted, picked by [EvalCases](h
 **Released:** 2026-12-07  
 **On EvalCases:** https://www.evalcases.com/models/nano-banana-3
 
-## Cases (53)
+## Cases (54)
 
 <table>
 <tr>
@@ -93,6 +93,7 @@ The best real-world Nano Banana 3 outputs people posted, picked by [EvalCases](h
 </tr>
 <tr>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/black-werewolf-crouching-on-white-ground"><img src="assets/thumbs/black-werewolf-crouching-on-white-ground.jpg" width="200" alt="Black werewolf crouching on white ground"></a><br><a href="cases/black-werewolf-crouching-on-white-ground.md">Black werewolf crouching on white ground</a> · 👍 3</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/three-pose-reference-generation"><img src="assets/thumbs/three-pose-reference-generation.jpg" width="200" alt="Car rendered from a three-pose reference sheet"></a><br><a href="cases/three-pose-reference-generation.md">Car rendered from a three-pose reference sheet</a> · 👍 2</td>
 </tr>
 </table>
 

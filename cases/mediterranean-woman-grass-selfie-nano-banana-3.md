@@ -9,7 +9,7 @@ An ultra-realistic candid smartphone selfie of a young woman lying on grass, gen
 | Model | [Nano Banana 3](../README.md) |
 | Category | [image-portrait-fashion](https://www.evalcases.com/categories/image-portrait-fashion) |
 | Author | [@chrisonss](https://x.com/chrisonss) |
-| Original post | 28k views · 423 likes · 22 reposts · 566 bookmarks · 0 replies (as of 2026-12-16) |
+| Original post | 67k views · 548 likes · 27 reposts · 747 bookmarks · 2 replies (as of 2026-12-17) |
 
 ## Prompt
 

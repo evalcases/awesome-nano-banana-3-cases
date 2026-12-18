@@ -9,7 +9,7 @@ A faded 1990s newspaper mugshot is cleaned up, sharpened and colorized into a cl
 | Model | [Nano Banana 3](../README.md) |
 | Category | [image-photo-edit](https://www.evalcases.com/categories/image-photo-edit) |
 | Author | [@ankarareport](https://x.com/ankarareport) |
-| Original post | 54k views · 68 likes · 8 reposts · 67 bookmarks · 10 replies (as of 2026-12-17) |
+| Original post | 631k views · 730 likes · 39 reposts · 531 bookmarks · 67 replies (as of 2026-12-18) |
 
 ## Output
 

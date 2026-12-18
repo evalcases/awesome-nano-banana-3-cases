@@ -9,7 +9,7 @@ An SNES-style pixel-art village turned into a playable game, with flowing water,
 | Model | [Nano Banana 3](../README.md) |
 | Category | [image-scenery](https://www.evalcases.com/categories/image-scenery) |
 | Author | [@lucianlamp](https://x.com/lucianlamp) |
-| Original post | 33k views · 427 likes · 26 reposts · 350 bookmarks · 14 replies (as of 2026-12-17) |
+| Original post | 34k views · 428 likes · 26 reposts · 351 bookmarks · 14 replies (as of 2026-12-18) |
 
 ## Output
 

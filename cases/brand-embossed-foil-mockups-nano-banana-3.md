@@ -9,7 +9,7 @@ Four macro close-ups of embossed, metallic-foil-stamped brand surfaces, each ada
 | Model | [Nano Banana 3](../README.md) |
 | Category | [image-design-typography](https://www.evalcases.com/categories/image-design-typography) |
 | Author | [@AmirMushich](https://x.com/AmirMushich) |
-| Original post | 3.7k views · 80 likes · 6 reposts · 68 bookmarks · 8 replies (as of 2026-12-17) |
+| Original post | 6.5k views · 143 likes · 7 reposts · 118 bookmarks · 12 replies (as of 2026-12-18) |
 
 ## Prompt
 

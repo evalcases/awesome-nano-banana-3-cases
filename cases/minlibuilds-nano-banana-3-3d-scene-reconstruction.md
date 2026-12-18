@@ -10,7 +10,7 @@
 | Category | [image-scenery](https://www.evalcases.com/categories/image-scenery) |
 | Tags | Shader, Three.js |
 | Author | [@MinLiBuilds](https://x.com/MinLiBuilds) |
-| Original post | 77k views · 928 likes · 125 reposts · 904 bookmarks · 37 replies (as of 2026-12-17) |
+| Original post | 77k views · 927 likes · 125 reposts · 904 bookmarks · 37 replies (as of 2026-12-18) |
 
 ## Output
 

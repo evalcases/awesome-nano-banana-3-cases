@@ -9,7 +9,7 @@ A photorealistic close-up smartphone selfie of a young woman with long dark hair
 | Model | [Nano Banana 3](../README.md) |
 | Category | [image-portrait-fashion](https://www.evalcases.com/categories/image-portrait-fashion) |
 | Author | [@chrisonss](https://x.com/chrisonss) |
-| Original post | 49k views · 687 likes · 47 reposts · 894 bookmarks · 6 replies (as of 2026-12-19) |
+| Original post | 50k views · 688 likes · 47 reposts · 896 bookmarks · 6 replies (as of 2026-12-19) |
 
 ## Prompt
 

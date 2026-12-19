@@ -9,7 +9,7 @@ A demo of a hand-drawn pixel-art game town with a library, cafe, record shop and
 | Model | [Nano Banana 3](../README.md) |
 | Category | [image-scenery](https://www.evalcases.com/categories/image-scenery) |
 | Author | [@Cayden970207](https://x.com/Cayden970207) |
-| Original post | 89k views · 764 likes · 44 reposts · 588 bookmarks · 43 replies (as of 2026-12-18) |
+| Original post | 91k views · 771 likes · 44 reposts · 592 bookmarks · 43 replies (as of 2026-12-19) |
 
 ## Output
 

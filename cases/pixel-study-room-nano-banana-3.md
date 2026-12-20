@@ -9,7 +9,7 @@ A pixel-art indoor study room with foreground occlusion, collision and depth, ge
 | Model | [Nano Banana 3](../README.md) |
 | Category | [image-scenery](https://www.evalcases.com/categories/image-scenery) |
 | Author | [@Cayden970207](https://x.com/Cayden970207) |
-| Original post | 274k views · 2.8k likes · 228 reposts · 2.8k bookmarks · 116 replies (as of 2026-12-19) |
+| Original post | 277k views · 2.8k likes · 228 reposts · 2.8k bookmarks · 115 replies (as of 2026-12-20) |
 
 ## Output
 

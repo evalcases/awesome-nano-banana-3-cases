@@ -9,7 +9,7 @@ Google AI introduces Nano Banana 3 for isolating objects, splitting layers, hex/
 | Model | [Nano Banana 3](../README.md) |
 | Category | [image-product-still](https://www.evalcases.com/categories/image-product-still) |
 | Author | [@GoogleAI](https://x.com/GoogleAI) |
-| Original post | 16M views · 2.2k likes · 147 reposts · 600 bookmarks · 107 replies (as of 2026-12-19) |
+| Original post | 18M views · 2.2k likes · 149 reposts · 617 bookmarks · 107 replies (as of 2026-12-20) |
 
 ## Output
 

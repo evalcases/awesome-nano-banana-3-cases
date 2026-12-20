@@ -9,7 +9,7 @@ A woman in an office is tied to a metal folding chair at a cluttered desk, with 
 | Model | [Nano Banana 3](../README.md) |
 | Category | [image-portrait-fashion](https://www.evalcases.com/categories/image-portrait-fashion) |
 | Author | [@hk_jb15ss](https://x.com/hk_jb15ss) |
-| Original post | 8.1k views · 198 likes · 20 reposts · 75 bookmarks · 4 replies (as of 2026-12-19) |
+| Original post | 8.2k views · 197 likes · 20 reposts · 76 bookmarks · 4 replies (as of 2026-12-20) |
 
 ## Output
 

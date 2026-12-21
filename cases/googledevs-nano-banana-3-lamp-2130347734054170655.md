@@ -9,7 +9,7 @@ Google for Developers shows Nano Banana 3 turning a rough sketch into a working 
 | Model | [Nano Banana 3](../README.md) |
 | Category | [image-design-typography](https://www.evalcases.com/categories/image-design-typography) |
 | Author | [@googledevs](https://x.com/googledevs) |
-| Original post | 50k views · 754 likes · 71 reposts · 218 bookmarks · 28 replies (as of 2026-12-20) |
+| Original post | 50k views · 754 likes · 71 reposts · 218 bookmarks · 28 replies (as of 2026-12-21) |
 
 ## Output
 

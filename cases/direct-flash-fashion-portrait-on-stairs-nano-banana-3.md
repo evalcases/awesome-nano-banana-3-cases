@@ -9,7 +9,7 @@ A direct-flash fashion portrait of a woman in a light dress standing on stairs i
 | Model | [Nano Banana 3](../README.md) |
 | Category | [image-portrait-fashion](https://www.evalcases.com/categories/image-portrait-fashion) |
 | Author | [@filipugc](https://x.com/filipugc) |
-| Original post | 14k views · 226 likes · 11 reposts · 339 bookmarks · 3 replies (as of 2026-12-20) |
+| Original post | 14k views · 230 likes · 11 reposts · 345 bookmarks · 3 replies (as of 2026-12-21) |
 
 ## Prompt
 

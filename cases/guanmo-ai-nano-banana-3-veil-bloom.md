@@ -9,7 +9,7 @@
 | Model | [Nano Banana 3](../README.md) |
 | Category | [image-design-typography](https://www.evalcases.com/categories/image-design-typography) |
 | Author | [@guanmo_ai](https://x.com/guanmo_ai) |
-| Original post | 42k views · 635 likes · 37 reposts · 432 bookmarks · 17 replies (as of 2026-12-21) |
+| Original post | 42k views · 635 likes · 37 reposts · 431 bookmarks · 17 replies (as of 2026-12-22) |
 
 ## Output
 

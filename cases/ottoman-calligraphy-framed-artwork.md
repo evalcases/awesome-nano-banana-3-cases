@@ -9,7 +9,7 @@ A framed piece of Ottoman Turkish calligraphy: three lines of black script on ag
 | Model | [Nano Banana 3](../README.md) |
 | Category | [image-design-typography](https://www.evalcases.com/categories/image-design-typography) |
 | Author | [@surucudev](https://x.com/surucudev) |
-| Original post | 406k views · 588 likes · 25 reposts · 346 bookmarks · 53 replies (as of 2026-12-21) |
+| Original post | 406k views · 587 likes · 25 reposts · 344 bookmarks · 53 replies (as of 2026-12-22) |
 
 ## Output
 

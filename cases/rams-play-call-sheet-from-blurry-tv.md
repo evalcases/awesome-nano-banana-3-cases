@@ -9,7 +9,7 @@ Nano Banana 3 rebuilds Sean McVay's Rams offensive play-call sheet in about 10 s
 | Model | [Nano Banana 3](../README.md) |
 | Category | [image-design-typography](https://www.evalcases.com/categories/image-design-typography) |
 | Author | [@Petttte](https://x.com/Petttte) |
-| Original post | 336k views · 106 likes · 4 reposts · 25 bookmarks · 24 replies (as of 2026-12-22) |
+| Original post | 336k views · 105 likes · 4 reposts · 25 bookmarks · 24 replies (as of 2026-12-23) |
 
 ## Output
 

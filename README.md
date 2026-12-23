@@ -10,7 +10,7 @@ The best real-world Nano Banana 3 outputs people posted, picked by [EvalCases](h
 **Released:** 2026-12-08  
 **On EvalCases:** https://www.evalcases.com/models/nano-banana-3
 
-## Cases (58)
+## Cases (59)
 
 <table>
 <tr>
@@ -32,7 +32,7 @@ The best real-world Nano Banana 3 outputs people posted, picked by [EvalCases](h
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/timjayas-nano-banana-3-538456"><img src="assets/thumbs/timjayas-nano-banana-3-538456.jpg" width="200" alt="Nano Banana 3 failed the Rubik’s cube mirror test https://t.co/lvWm5qYSED"></a><br><a href="cases/timjayas-nano-banana-3-538456.md">Nano Banana 3 failed the Rubik’s cube mirror test https://t.co/lvWm5qYSED</a> · 👍 1.1k</td>
 </tr>
 <tr>
-<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/magenta-smooche-foundation-bottle"><img src="assets/thumbs/magenta-smooche-foundation-bottle.jpg" width="200" alt="Magenta Smooche color-changing foundation bottle"></a><br><a href="cases/magenta-smooche-foundation-bottle.md">Magenta Smooche color-changing foundation bottle</a> · 👍 607</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/magenta-smooche-foundation-bottle"><img src="assets/thumbs/magenta-smooche-foundation-bottle.jpg" width="200" alt="Magenta Smooche color-changing foundation bottle"></a><br><a href="cases/magenta-smooche-foundation-bottle.md">Magenta Smooche color-changing foundation bottle</a> · 👍 606</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/guanmo-ai-nano-banana-3-veil-bloom"><img src="assets/thumbs/guanmo-ai-nano-banana-3-veil-bloom.jpg" width="200" alt="Nano Banana 3 与 Gemini 4 Neon 做出的 VEIL &amp; BLOOM 网站"></a><br><a href="cases/guanmo-ai-nano-banana-3-veil-bloom.md">Nano Banana 3 与 Gemini 4 Neon 做出的 VEIL &amp; BLOOM 网站</a> · 👍 635</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/ottoman-calligraphy-framed-artwork"><img src="assets/thumbs/ottoman-calligraphy-framed-artwork.jpg" width="200" alt="Ottoman Turkish calligraphy in a framed illuminated panel"></a><br><a href="cases/ottoman-calligraphy-framed-artwork.md">Ottoman Turkish calligraphy in a framed illuminated panel</a> · 👍 587</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/googledevs-nano-banana-3-lamp-2130347734054170655"><img src="assets/thumbs/googledevs-nano-banana-3-lamp-2130347734054170655.jpg" width="200" alt="Nano Banana 3: sketch to 3D-printed lamp via multi-turn edits"></a><br><a href="cases/googledevs-nano-banana-3-lamp-2130347734054170655.md">Nano Banana 3: sketch to 3D-printed lamp via multi-turn edits</a> · 👍 754</td>
@@ -98,6 +98,7 @@ The best real-world Nano Banana 3 outputs people posted, picked by [EvalCases](h
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/rya-nooo-nano-banana-3-805104"><img src="assets/thumbs/rya-nooo-nano-banana-3-805104.jpg" width="200" alt="nano banana 3 is out and i have a test for it. still mixels and fake pixel art, am i usi…"></a><br><a href="cases/rya-nooo-nano-banana-3-805104.md">nano banana 3 is out and i have a test for it. still mixels and fake pixel art, am i usi…</a> · 👍 31</td>
 </tr>
 <tr>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/three-pose-prompt-second-set"><img src="assets/thumbs/three-pose-prompt-second-set.jpg" width="200" alt="Portrait generated from a three-pose reference sheet"></a><br><a href="cases/three-pose-prompt-second-set.md">Portrait generated from a three-pose reference sheet</a> · 👍 3</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/black-werewolf-crouching-on-white-ground"><img src="assets/thumbs/black-werewolf-crouching-on-white-ground.jpg" width="200" alt="Black werewolf crouching on white ground"></a><br><a href="cases/black-werewolf-crouching-on-white-ground.md">Black werewolf crouching on white ground</a> · 👍 3</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/three-pose-reference-generation"><img src="assets/thumbs/three-pose-reference-generation.jpg" width="200" alt="Car rendered from a three-pose reference sheet"></a><br><a href="cases/three-pose-reference-generation.md">Car rendered from a three-pose reference sheet</a> · 👍 2</td>
 </tr>

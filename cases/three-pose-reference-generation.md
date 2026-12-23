@@ -9,7 +9,7 @@ A three-pose reference image of a small silver hatchback, shown from front, top 
 | Model | [Nano Banana 3](../README.md) |
 | Category | [image-product-still](https://www.evalcases.com/categories/image-product-still) |
 | Author | [@asakouhinomu](https://x.com/asakouhinomu) |
-| Original post | 5.4k views · 2 likes · 0 reposts · 0 bookmarks · 0 replies (as of 2026-12-22) |
+| Original post | 6k views · 2 likes · 0 reposts · 0 bookmarks · 0 replies (as of 2026-12-23) |
 
 ## Output
 

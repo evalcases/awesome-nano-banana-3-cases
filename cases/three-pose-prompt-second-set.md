@@ -9,7 +9,7 @@ A reference sheet of a young woman with a black bob in three poses, next to a ge
 | Model | [Nano Banana 3](../README.md) |
 | Category | [image-portrait-fashion](https://www.evalcases.com/categories/image-portrait-fashion) |
 | Author | [@asakouhinomu](https://x.com/asakouhinomu) |
-| Original post | 5.5k views · 3 likes · 0 reposts · 3 bookmarks · 0 replies (as of 2026-12-23) |
+| Original post | 5.7k views · 3 likes · 0 reposts · 3 bookmarks · 0 replies (as of 2026-12-24) |
 
 ## Output
 

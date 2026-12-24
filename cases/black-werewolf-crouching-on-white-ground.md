@@ -9,7 +9,7 @@ A muscular black werewolf crouches on a white studio ground, claws down, glowing
 | Model | [Nano Banana 3](../README.md) |
 | Category | [image-illustration-character](https://www.evalcases.com/categories/image-illustration-character) |
 | Author | [@asakouhinomu](https://x.com/asakouhinomu) |
-| Original post | 6.1k views · 3 likes · 0 reposts · 2 bookmarks · 0 replies (as of 2026-12-23) |
+| Original post | 6.3k views · 3 likes · 0 reposts · 2 bookmarks · 0 replies (as of 2026-12-24) |
 
 ## Output
 

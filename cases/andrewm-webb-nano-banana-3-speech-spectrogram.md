@@ -9,7 +9,7 @@ AndrewM_Webb shows Nano Banana 3 generating a spectrogram that looks like almost
 | Model | [Nano Banana 3](../README.md) |
 | Category | [image-design-typography](https://www.evalcases.com/categories/image-design-typography) |
 | Author | [@AndrewM_Webb](https://x.com/AndrewM_Webb) |
-| Original post | 9.3k views · 147 likes · 7 reposts · 41 bookmarks · 5 replies (as of 2026-12-23) |
+| Original post | 9.3k views · 147 likes · 7 reposts · 41 bookmarks · 5 replies (as of 2026-12-24) |
 
 ## Output
 

@@ -9,7 +9,7 @@ New scenes for a pixel game world, including an underwater world with a mother w
 | Model | [Nano Banana 3](../README.md) |
 | Category | [image-scenery](https://www.evalcases.com/categories/image-scenery) |
 | Author | [@Cayden970207](https://x.com/Cayden970207) |
-| Original post | 3k views · 56 likes · 8 reposts · 13 bookmarks · 13 replies (as of 2026-12-24) |
+| Original post | 13k views · 263 likes · 15 reposts · 122 bookmarks · 26 replies (as of 2026-12-25) |
 
 ## Output
 

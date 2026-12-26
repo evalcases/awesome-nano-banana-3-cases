@@ -9,7 +9,7 @@ A dress-up tool built from a single anime illustration: 9 facial expressions, 7 
 | Model | [Nano Banana 3](../README.md) |
 | Category | [image-illustration-character](https://www.evalcases.com/categories/image-illustration-character) |
 | Author | [@AI_swwww](https://x.com/AI_swwww) |
-| Original post | 29k views · 288 likes · 34 reposts · 317 bookmarks · 11 replies (as of 2026-12-25) |
+| Original post | 29k views · 288 likes · 34 reposts · 316 bookmarks · 11 replies (as of 2026-12-26) |
 
 ## Prompt
 

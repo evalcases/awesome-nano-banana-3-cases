@@ -9,7 +9,7 @@ A playable-looking game scene of a rabbit character running through a town stree
 | Model | [Nano Banana 3](../README.md) |
 | Category | [video-other](https://www.evalcases.com/categories/video-other) |
 | Author | [@JamesMalsawm](https://x.com/JamesMalsawm) |
-| Original post | 71k views · 153 likes · 10 reposts · 55 bookmarks · 138 replies (as of 2026-12-28) |
+| Original post | 185k views · 208 likes · 14 reposts · 84 bookmarks · 251 replies (as of 2026-12-29) |
 
 ## Output
 
